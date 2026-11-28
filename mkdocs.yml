@@ -37,7 +37,7 @@ theme:
         icon: material/brightness-4
         name: Switch to system preference
   features:
-    - navigation.tabs          # top-level tabs: Home / Personal Projects / Blog / About
+    - navigation.tabs          # top-level tabs: Home / Personal Projects / Blog / Notes / About
     # navigation.sections is off so project sections fold open and closed; the blog's
     # Archive and Categories are kept open by javascripts/blog-nav-open.js
     - navigation.indexes       # a folder's index.md becomes its landing page
@@ -117,4 +117,7 @@ nav:
           - FAQ: projects/market-theme-map/faq.md
   - Blog:
       - blog/index.md
+  - Notes:
+      - notes/index.md
+      - Scheduled dashboards on GitHub Pages: notes/github-actions-pages-dashboards.md
   - About: about.md
