@@ -14,4 +14,13 @@ for, and ideas for my own projects.
 
   [:octicons-arrow-right-24: Read the note](github-actions-pages-dashboards.md)
 
+- :material-tag-outline:{ .lg .middle } **Shipping a release with Git tags**
+
+  ---
+
+  Merge, tag, let GitHub build the release, then install the new version on
+  Windows, plus how to check that the tag push worked.
+
+  [:octicons-arrow-right-24: Read the note](shipping-a-release-with-tags.md)
+
 </div>
