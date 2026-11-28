@@ -120,4 +120,5 @@ nav:
   - Notes:
       - notes/index.md
       - Scheduled dashboards on GitHub Pages: notes/github-actions-pages-dashboards.md
+      - Shipping a release with Git tags: notes/shipping-a-release-with-tags.md
   - About: about.md
