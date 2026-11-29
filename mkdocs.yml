@@ -115,8 +115,7 @@ nav:
           - Features: projects/market-theme-map/features.md
           - Screenshots: projects/market-theme-map/screenshots.md
           - FAQ: projects/market-theme-map/faq.md
-  - Trading:
-      - blog/category/trading
+  - Trading: /blog/category/trading/   # absolute link so it works from every page
   - Blog:
       - blog/index.md
   - Notes:
