@@ -118,7 +118,7 @@ nav:
   - Blog:
       - blog/index.md
   - Trading:
-      - blog/category/trading.md
+      - blog/category/trading
   - Notes:
       - notes/index.md
       - Scheduled dashboards on GitHub Pages: notes/github-actions-pages-dashboards.md
