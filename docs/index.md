@@ -6,9 +6,9 @@ hide:
 
 # Welcome
 
-... to my 'sandbox' where I save and share details about my project ideas. I publish some of the code for my projects on my personal GiHub page-> 
+... to my 'sandbox' where I save and share details about my coding projects. I publish some of the code for my projects on my personal GiHub page-> 
 [GitHub](https://github.com/trader-larry){ target=_blank rel=noopener }. Publishing here also, allows me to explain the projects in more detail than a README file on GitHub allows: what each app does: how to get started: working
-examples with screenshots: answers to common questions: and notes on what's changed.
+examples with screenshots: answers to common questions: and notes on what's changed. I'll also be adding posts here related to stock and options trading as well as dividend investing for income.
 
 ## Personal Projects
 
