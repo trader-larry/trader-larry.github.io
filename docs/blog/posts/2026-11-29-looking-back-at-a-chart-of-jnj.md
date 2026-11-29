@@ -1,5 +1,5 @@
 ---
-title: Looking back at a chart of JNJ
+title: Looking Back at a Chart of JNJ
 date: 2026-11-29
 categories:
   - Trading
