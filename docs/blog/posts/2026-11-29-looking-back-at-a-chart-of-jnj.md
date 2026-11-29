@@ -4,6 +4,8 @@ date: 2026-11-29
 categories:
   - Trading
   - Stocks
+tags:
+  - jnj
 draft: false
 authors:
   - larry
