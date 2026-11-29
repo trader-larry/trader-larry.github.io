@@ -107,6 +107,9 @@ authors:
   - larry
 categories:
   - Trading
+  - Stocks
+tags:
+  - SPY
 draft: true
 ---
 
@@ -122,6 +125,10 @@ The rest of the post...
 - **date:** the publish date. Posts are sorted by it, newest first.
 - **categories:** any name you like, e.g. `Trading`, `Options`, `Dividend Dashboard`.
   A new name automatically gets its own category page. You can list more than one.
+- **tags:** (optional) tickers or topics, e.g. `JNJ`, `SPY`. Each one links to the
+  [Tags page](https://traderlarry.com/blog/tags/), which lists every post per tag.
+  Use tags for tickers and keep categories for broad topics, so the sidebar stays short.
+  For trading posts, pick `Trading` plus `Stocks` or `Options`.
 - **draft: true:** keeps the post off the live site. Delete that line when it's ready.
 - **`((more))`:** everything above it is the teaser on the blog's front page.
 

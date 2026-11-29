@@ -4,6 +4,9 @@ authors:
   - larry
 categories:
   - Trading
+  - Stocks
+tags:
+  - SPY
 draft: true
 ---
 

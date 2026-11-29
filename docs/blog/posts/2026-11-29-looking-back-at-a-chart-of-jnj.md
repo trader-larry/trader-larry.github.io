@@ -3,6 +3,9 @@ title: Looking back at a chart of $JNJ
 date: 2026-11-29
 categories:
   - Trading
+  - Stocks
+tags:
+  - JNJ
 draft: false
 authors:
   - larry
