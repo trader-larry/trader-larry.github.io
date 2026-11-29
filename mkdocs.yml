@@ -93,6 +93,9 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/trader-larry
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/_TraderLarry
+      name: TraderLarry on X
 
 nav:
   - Home: index.md
