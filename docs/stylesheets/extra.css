@@ -44,3 +44,10 @@
 .md-typeset .image-grid.phones img {
   max-height: 24rem;
 }
+
+/* Date line on the "Latest posts" cards on the home page. */
+.md-typeset .latest-posts__date {
+  margin-top: -0.6em;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.85em;
+}

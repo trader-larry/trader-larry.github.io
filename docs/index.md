@@ -50,4 +50,11 @@ examples with screenshots: answers to common questions: and notes on what's chan
 
 ## Latest posts
 
+<div id="latest-posts" data-count="2" markdown>
+
 Progress notes, new features and how-tos live on the [blog](blog/index.md).
+
+</div>
+
+<!-- The two newest posts are filled in by javascripts/latest-posts.js.
+     Change data-count above to show more or fewer. -->
