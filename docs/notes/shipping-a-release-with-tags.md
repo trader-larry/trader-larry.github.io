@@ -28,7 +28,7 @@ to installing it on a Windows PC. `vX.Y.Z` is the new version number and
    Changes** in Source Control so your copy has the merged code.
 3. **Tag.** Press ++f1++, run **Git: Create Tag**, type `vX.Y.Z` and press
    ++enter++. Press ++enter++ again to skip the tag message. Then press
-   ++f1++ and run **Git: Push Tags**.
+   ++f1++ and run **Git: Push Tags** and choose `origin`.
 4. **Download.** When the build finishes (often about 10 minutes), open
    **Releases** on the repo page and download `MyApp-vX.Y.Z-windows.zip`
    under **Assets**.
