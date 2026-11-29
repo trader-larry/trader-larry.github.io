@@ -87,6 +87,7 @@ extra_css:
 extra_javascript:
   - javascripts/read-more.js   # hides the ((more)) line on full posts
   - javascripts/blog-nav-open.js   # keeps Archive and Categories open in the blog sidebar
+  - javascripts/latest-posts.js    # shows the newest blog posts on the home page
 
 extra:
   social:
