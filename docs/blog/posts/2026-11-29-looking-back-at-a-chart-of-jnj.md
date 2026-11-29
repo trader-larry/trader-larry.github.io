@@ -14,3 +14,8 @@ authors:
 
 ![image.png](../../assets/images/blog/image-3.png)
 
+((more))
+
+At the time I added those horizontal lines, I was likely looking for support levels where I would feel safe owning shares if any of my short term options trades caused assignment at the strikes I selected at the time. Once my trades were closed, I moved on and never checked JNJ again since I was only focusing on short term trade ideas at the time. 
+
+Looking back, we can have short term trading strategies AND long term strategies/positions at the same time. I have been terrible at doing both at the same time, which has caused me to miss out on many potential multi year gains. If I were starting over younger again, I would place more emphasis on long term positions and short term tradign would be secondary. 
