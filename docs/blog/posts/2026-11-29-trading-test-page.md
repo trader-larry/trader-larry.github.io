@@ -1,5 +1,5 @@
 ---
-title: Trading Test Page
+title: Looking back at a chart of $JNJ
 date: 2026-11-29
 categories:
   - Trading
