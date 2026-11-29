@@ -49,6 +49,11 @@ content:
             - Dividend Dashboard
             - Market Theme Map
             - Pages CMS
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+        description: Tickers or topics, one per box, e.g. JNJ or SPY (no $). Each tag gets a spot on the Tags page.
       - name: draft
         label: Draft (hidden from the site until you untick this)
         type: boolean
