@@ -48,6 +48,17 @@ I'll also be adding posts here related to stock and options trading as well as d
   [:octicons-arrow-right-24: Read more](projects/market-theme-map/index.md) ·
   [:material-play-circle: Try it live](https://market-theme-map.onrender.com/){ target=_blank rel=noopener }
 
+- :material-heart-pulse:{ .lg .middle } **Glucose and Blood Pressure Tracker**
+
+  ---
+
+  A free Google Sheets template: log your morning fasting glucose and blood
+  pressure from your phone with a Google Form, and see 7, 30 and 90-day
+  averages, an estimated A1c and charts. Your readings stay in your own Google account.
+
+  [:octicons-arrow-right-24: Read more](projects/glucose-bp-tracker/index.md) ·
+  [:material-content-copy: Make a copy](https://docs.google.com/spreadsheets/d/1J_bY75l3lpX58nFIZ6s7qPdWlIvQP-N6-yO-DtF-Wfg/copy){ target=_blank rel=noopener }
+
 </div>
 
 ## Latest posts

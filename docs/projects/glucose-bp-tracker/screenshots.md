@@ -1,0 +1,30 @@
+# Screenshots
+
+All screenshots use the template's built-in demo data, so every reading and the
+lab result are made up.
+
+## Dashboard
+
+The latest reading, glucose averages for 7, 30 and 90 days with color-coded
+ranges, blood pressure averages and the estimated A1c next to the latest lab result.
+
+![Dashboard tab with demo data: latest reading, glucose and blood pressure averages and estimated A1c](../../assets/images/glucose-bp-tracker/1-dashboard.webp){ .screenshot loading=lazy }
+
+## Charts
+
+Ninety days of demo fasting readings against dashed target lines, and morning
+blood pressure.
+
+![Fasting Glucose and Morning Blood Pressure charts with demo data](../../assets/images/glucose-bp-tracker/2-charts.webp){ .screenshot loading=lazy }
+
+## Lab A1c
+
+A made-up lab result next to the estimate from the 90 days of readings before it.
+
+![Lab A1c tab with one made-up lab result and the matching estimate](../../assets/images/glucose-bp-tracker/3-lab-a1c.webp){ .screenshot loading=lazy }
+
+## Settings
+
+Units, target ranges, blood pressure on or off, and which tab the Dashboard reads.
+
+![Settings tab with units, normal and elevated ranges, the blood pressure switch and the responses tab name](../../assets/images/glucose-bp-tracker/4-settings.webp){ .screenshot loading=lazy }
