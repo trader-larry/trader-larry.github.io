@@ -15,7 +15,7 @@ builds the Form for you. Everything stays in your own Google account.
     straight away. None of it is a real person's data, and the
     [Getting started](getting-started.md#5-clear-the-demo-data) steps show how to clear it.
 
-![Dashboard tab with demo data: latest reading, 7, 30 and 90-day glucose averages with color-coded ranges, blood pressure averages, estimated and lab A1c, and the fasting glucose chart](../../assets/images/glucose-bp-tracker/overview.webp){ .screenshot }
+![Dashboard tab with demo data: latest reading of 110 marked Elevated, 7, 30 and 90-day glucose averages highlighted by range, blood pressure averages, and an estimated A1c of 5.8% next to the latest lab A1c](../../assets/images/glucose-bp-tracker/1-dashboard.webp){ .screenshot }
 
 ## Why I built it
 

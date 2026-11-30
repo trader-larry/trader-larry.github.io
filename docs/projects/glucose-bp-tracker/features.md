@@ -68,7 +68,9 @@ Two line charts sit under the tables:
 - **Morning Blood Pressure:** systolic and diastolic over time. Days without a
   blood pressure reading are skipped rather than drawn as zero.
 
-![Fasting Glucose chart with 90 days of demo readings and dashed target lines, and the Morning Blood Pressure chart with systolic and diastolic lines](../../assets/images/glucose-bp-tracker/2-charts.webp){ .screenshot loading=lazy }
+![Fasting Glucose chart with 90 days of demo readings between dashed Normal limit and Elevated limit lines](../../assets/images/glucose-bp-tracker/2a-glucose-chart.webp){ .screenshot loading=lazy }
+
+![Morning Blood Pressure chart with demo systolic and diastolic lines from September to November](../../assets/images/glucose-bp-tracker/2b-bp-chart.webp){ .screenshot loading=lazy }
 
 ## Logging from your phone
 

@@ -15,7 +15,9 @@ ranges, blood pressure averages and the estimated A1c next to the latest lab res
 Ninety days of demo fasting readings against dashed target lines, and morning
 blood pressure.
 
-![Fasting Glucose and Morning Blood Pressure charts with demo data](../../assets/images/glucose-bp-tracker/2-charts.webp){ .screenshot loading=lazy }
+![Fasting Glucose chart with 90 days of demo readings between dashed Normal limit and Elevated limit lines](../../assets/images/glucose-bp-tracker/2a-glucose-chart.webp){ .screenshot loading=lazy }
+
+![Morning Blood Pressure chart with demo systolic and diastolic lines from September to November](../../assets/images/glucose-bp-tracker/2b-bp-chart.webp){ .screenshot loading=lazy }
 
 ## Lab A1c
 
