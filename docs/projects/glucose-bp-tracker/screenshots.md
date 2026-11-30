@@ -3,6 +3,21 @@
 All screenshots use the template's built-in demo data, so every reading and the
 lab result are made up.
 
+## The Form on a phone
+
+What you fill in each morning. Only the date and glucose are required.
+
+<div class="image-grid phones" markdown>
+<figure markdown="span">
+  ![The Google Form on a phone: title, a note to test before eating or drinking, and the required Date and Fasting glucose questions](../../assets/images/glucose-bp-tracker/5-form-phone.webp){ .screenshot loading=lazy }
+  <figcaption>Date and glucose</figcaption>
+</figure>
+<figure markdown="span">
+  ![The rest of the Form on a phone: optional Systolic, Diastolic, Pulse and Notes questions and the Submit button](../../assets/images/glucose-bp-tracker/6-form-phone-bottom.webp){ .screenshot loading=lazy }
+  <figcaption>Optional blood pressure, pulse and notes</figcaption>
+</figure>
+</div>
+
 ## Dashboard
 
 The latest reading, glucose averages for 7, 30 and 90 days with color-coded

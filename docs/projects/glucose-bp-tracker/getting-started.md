@@ -197,8 +197,7 @@ function clearSampleData() {
 
 What it does:
 
-- **Create my Google Form** makes a Form called "Morning fasting glucose" in your
-  Drive with the questions from step 3. It only accepts sensible numbers (20 to
+- **Create my Google Form** makes a Form in your Drive with the questions from step 3. It only accepts sensible numbers (20 to
   700 mg/dL, or 1 to 40 mmol/L, for glucose), and leaves out the blood pressure
   questions if **Track blood pressure** is **No**. It then links the Form to your
   Sheet and writes the new tab's name and the Form's link on the Settings tab.

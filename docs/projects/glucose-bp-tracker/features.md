@@ -79,6 +79,17 @@ systolic, diastolic, pulse and a note (for example "late dinner" or "sick").
 Add the Form to your phone's home screen and it opens like an app. The Form
 writes straight into your Sheet, so there's nothing to sync.
 
+<div class="image-grid phones" markdown>
+<figure markdown="span">
+  ![The Google Form on a phone: title, a note to test before eating or drinking, and the required Date and Fasting glucose questions](../../assets/images/glucose-bp-tracker/5-form-phone.webp){ .screenshot loading=lazy }
+  <figcaption>Date and glucose</figcaption>
+</figure>
+<figure markdown="span">
+  ![The rest of the Form on a phone: optional Systolic, Diastolic, Pulse and Notes questions and the Submit button](../../assets/images/glucose-bp-tracker/6-form-phone-bottom.webp){ .screenshot loading=lazy }
+  <figcaption>Optional blood pressure, pulse and notes</figcaption>
+</figure>
+</div>
+
 ## mg/dL or mmol/L
 
 Choose your unit on the Settings tab and type readings in that unit. The
