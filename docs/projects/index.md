@@ -37,6 +37,15 @@ a feature tour, screenshots and an FAQ.
   [:material-download: Download](https://github.com/trader-larry/market-theme-map/releases/latest){ target=_blank rel=noopener } ·
   [:fontawesome-brands-github: Repo](https://github.com/trader-larry/market-theme-map){ target=_blank rel=noopener }
 
+- :material-heart-pulse:{ .lg .middle } **Glucose and Blood Pressure Tracker**
+
+  ---
+
+  A Google Sheets template for logging fasting glucose and blood pressure from your phone.
+
+  [:octicons-arrow-right-24: Overview](glucose-bp-tracker/index.md) ·
+  [:material-content-copy: Make a copy](https://docs.google.com/spreadsheets/d/1J_bY75l3lpX58nFIZ6s7qPdWlIvQP-N6-yO-DtF-Wfg/copy){ target=_blank rel=noopener }
+
 </div>
 
 <!--

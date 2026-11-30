@@ -119,6 +119,12 @@ nav:
           - Features: projects/market-theme-map/features.md
           - Screenshots: projects/market-theme-map/screenshots.md
           - FAQ: projects/market-theme-map/faq.md
+      - Glucose & BP Tracker:
+          - projects/glucose-bp-tracker/index.md
+          - Getting started: projects/glucose-bp-tracker/getting-started.md
+          - Features: projects/glucose-bp-tracker/features.md
+          - Screenshots: projects/glucose-bp-tracker/screenshots.md
+          - FAQ: projects/glucose-bp-tracker/faq.md
   - Trading: /blog/category/trading/   # absolute link so it works from every page
   - Blog:
       - blog/index.md
