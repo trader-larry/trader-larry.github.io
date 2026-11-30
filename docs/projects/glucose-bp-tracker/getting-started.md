@@ -135,7 +135,7 @@ function createForm() {
   const unit = settings.getRange('B5').getValue() || 'mg/dL';
   const trackBp = String(settings.getRange('B9').getValue()).toLowerCase() !== 'no';
 
-  const form = FormApp.create('Morning fasting glucose');
+  const form = FormApp.create('Morning fasting glucose and BP');
   form.setDescription('Test before eating or drinking anything except water.' +
     (trackBp ? ' Blood pressure is optional.' : ''));
 
