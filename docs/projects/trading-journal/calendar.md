@@ -1,0 +1,39 @@
+# Calendar and daily review
+
+The calendar is where I start each day: green and red days at a glance, then a
+click into any day for the detail.
+
+## Trade calendar
+
+Each trading day shows its net P&L and number of trades, with a weekly total in
+the last column and a monthly total in the corner. **Show Grid Text** and
+**Show Trade Count** turn the numbers on or off for a cleaner view, and it
+follows the app's light or dark mode.
+
+=== "Year"
+
+    ![Trade Calendar for the year to date: eleven months of green and red days with monthly totals](../../assets/images/trading-journal/calendar-year.webp){ .screenshot loading=lazy }
+
+=== "Month"
+
+    ![Trade Calendar for November 2026 in dark mode with daily P&L, trade counts and weekly totals](../../assets/images/trading-journal/calendar-month.webp){ .screenshot loading=lazy }
+
+=== "Light mode"
+
+    ![Trade Calendar for November 2026 in light mode](../../assets/images/trading-journal/calendar-light.webp){ .screenshot loading=lazy }
+
+## One day in detail
+
+Clicking a day opens its own page: the symbols traded, P&L and contracts by
+symbol, the day's win rate and profit factor, and every trade from that day.
+
+![Daily Trading Overview for November 27: charts by symbol, stat cards and the day's trades](../../assets/images/trading-journal/daily-detail.webp){ .screenshot loading=lazy }
+
+## Open positions
+
+Every leg that's still open, across all accounts, with its strike, expiration,
+entry price and strategy. Stock held for income shows here too.
+
+![Open Positions Report: open credit spread legs and income stock positions](../../assets/images/trading-journal/open-positions.webp){ .screenshot loading=lazy }
+
+Next: [Performance reports](reports.md).

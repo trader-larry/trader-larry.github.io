@@ -1,7 +1,7 @@
 # Personal Projects
 
-Each project has its own section with an overview, a getting-started guide,
-a feature tour, screenshots and an FAQ.
+Each project has its own section with an overview, a feature tour and an FAQ.
+The ones you can download also have a getting-started guide and screenshots.
 
 <div class="grid cards" markdown>
 
@@ -45,6 +45,15 @@ a feature tour, screenshots and an FAQ.
 
   [:octicons-arrow-right-24: Overview](glucose-bp-tracker/index.md) ·
   [:material-content-copy: Make a copy](https://docs.google.com/spreadsheets/d/1J_bY75l3lpX58nFIZ6s7qPdWlIvQP-N6-yO-DtF-Wfg/copy){ target=_blank rel=noopener }
+
+- :material-notebook-edit-outline:{ .lg .middle } **Trading Journal**
+
+  ---
+
+  My private options trading journal: broker imports, a P&L calendar and reports by symbol, strategy and tag.
+
+  [:octicons-arrow-right-24: Overview](trading-journal/index.md) ·
+  :material-lock-outline: Private project
 
 </div>
 
