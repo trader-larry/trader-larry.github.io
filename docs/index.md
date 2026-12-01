@@ -59,6 +59,16 @@ I'll also be adding posts here related to stock and options trading as well as d
   [:octicons-arrow-right-24: Read more](projects/glucose-bp-tracker/index.md) ·
   [:material-content-copy: Make a copy](https://docs.google.com/spreadsheets/d/1J_bY75l3lpX58nFIZ6s7qPdWlIvQP-N6-yO-DtF-Wfg/copy){ target=_blank rel=noopener }
 
+- :material-notebook-edit-outline:{ .lg .middle } **Trading Journal**
+
+  ---
+
+  My private options trading journal: it imports broker CSVs, merges option legs
+  into spreads, and shows a P&L calendar and reports by symbol, strategy and tag.
+
+  [:octicons-arrow-right-24: Read more](projects/trading-journal/index.md) ·
+  :material-lock-outline: Private project
+
 </div>
 
 ## Latest posts

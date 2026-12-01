@@ -125,6 +125,14 @@ nav:
           - Features: projects/glucose-bp-tracker/features.md
           - Screenshots: projects/glucose-bp-tracker/screenshots.md
           - FAQ: projects/glucose-bp-tracker/faq.md
+      - Trading Journal:
+          - projects/trading-journal/index.md
+          - How it works: projects/trading-journal/how-it-works.md
+          - Calendar and daily review: projects/trading-journal/calendar.md
+          - Performance reports: projects/trading-journal/reports.md
+          - Symbols, strategies and tags: projects/trading-journal/breakdowns.md
+          - Dividends and income: projects/trading-journal/dividends.md
+          - FAQ: projects/trading-journal/faq.md
   - Trading: /blog/category/trading/   # absolute link so it works from every page
   - Blog:
       - blog/index.md
