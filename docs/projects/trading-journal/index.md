@@ -1,6 +1,6 @@
 # Trading Journal
 
-A private trading journal I built for my own options trading. It imports trade
+A private trading journal I built for my own stock and options trading. It imports trade
 history from my brokers' CSV exports, merges the separate option legs into one
 spread per trade, and turns them into a P&L calendar, daily to yearly reports,
 and breakdowns by symbol, strategy, tag and dividend income. It runs on my own

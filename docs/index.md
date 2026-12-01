@@ -63,7 +63,7 @@ I'll also be adding posts here related to stock and options trading as well as d
 
   ---
 
-  My private options trading journal: it imports broker CSVs, merges option legs
+  My private stock and options trading journal: it imports broker CSVs, merges option legs
   into spreads, and shows a P&L calendar and reports by symbol, strategy and tag.
 
   [:octicons-arrow-right-24: Read more](projects/trading-journal/index.md) ·
