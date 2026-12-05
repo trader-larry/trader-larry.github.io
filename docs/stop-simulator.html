@@ -35,7 +35,8 @@ kbd{font:600 11px var(--mono);background:#0a0f15;border:1px solid var(--ln2);bor
 .stats div{padding:6px 14px;border-left:1px solid var(--ln)}.stats div:first-child{border:0}
 .stats small{display:block;font-size:12px;color:var(--mut)}
 .stats b{font:600 14px var(--mono);white-space:nowrap}
-.tools{display:flex;gap:8px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.home{display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;border:1px solid var(--ln2);border-radius:8px;color:var(--mut);text-decoration:none;font-size:14px;white-space:nowrap}.home:hover{color:var(--ink);border-color:#3a4a5e}.home:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .scen{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(3vw,14px);border-bottom:1px solid var(--ln)}
 .scen>span{font-size:13px;color:var(--mut);margin-right:4px}
 #chips{display:flex;flex-wrap:wrap;gap:6px;flex:1}
@@ -141,6 +142,7 @@ td.n,th.n{text-align:right;font-family:var(--mono)}
     <div><small>Streak</small><b id="s-sk">0</b></div>
   </div>
   <div class="tools">
+    <a class="home" href="https://traderlarry.com/">← traderlarry.com</a>
     <button data-act="sfx" id="b-sfx" aria-pressed="true">Sound on</button>
     <button data-act="log">Log (<span id="s-log">0</span>)</button>
     <button data-act="help" aria-label="How it works">?</button>
