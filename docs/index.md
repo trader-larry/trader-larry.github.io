@@ -69,6 +69,17 @@ I'll also be adding posts here related to stock and options trading as well as d
   [:octicons-arrow-right-24: Read more](projects/trading-journal/index.md) ·
   :material-lock-outline: Private project
 
+- :material-stairs-up:{ .lg .middle } **Ratchet Stop Simulator**
+
+  ---
+
+  A browser game for practicing stop-loss management on random charts: set your
+  initial stop, print one candle at a time and trail the stop higher. It can only go up.
+
+  [:octicons-arrow-right-24: Read more](projects/ratchet-stop-simulator/index.md) ·
+  [:material-play-circle: Try it live](/stop-simulator.html){ target=_blank rel=noopener } ·
+  :material-lock-outline: Private project
+
 </div>
 
 ## Latest posts
