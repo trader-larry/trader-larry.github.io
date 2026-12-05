@@ -55,6 +55,16 @@ The ones you can download also have a getting-started guide and screenshots.
   [:octicons-arrow-right-24: Overview](trading-journal/index.md) ·
   :material-lock-outline: Private project
 
+- :material-stairs-up:{ .lg .middle } **Ratchet Stop Simulator**
+
+  ---
+
+  A browser game for practicing stop-loss management: set your risk, then trail the stop one candle at a time.
+
+  [:octicons-arrow-right-24: Overview](ratchet-stop-simulator/index.md) ·
+  [:material-play-circle: Try it live](/stop-simulator.html){ target=_blank rel=noopener } ·
+  :material-lock-outline: Private project
+
 </div>
 
 <!--

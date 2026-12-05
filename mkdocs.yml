@@ -133,6 +133,7 @@ nav:
           - Symbols, strategies and tags: projects/trading-journal/breakdowns.md
           - Dividends and income: projects/trading-journal/dividends.md
           - FAQ: projects/trading-journal/faq.md
+      - Ratchet Stop Simulator: projects/ratchet-stop-simulator/index.md
   - Trading: /blog/category/trading/   # absolute link so it works from every page
   - Blog:
       - blog/index.md
