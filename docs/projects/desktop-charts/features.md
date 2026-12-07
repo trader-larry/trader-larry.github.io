@@ -71,6 +71,8 @@ Favorites. Hover a legend row to hide, edit or remove an indicator.
 - VWAP (session) and Anchored VWAP
 - Key levels: previous session high, low and close, and today's open
 - SPX Levels (XSP): the day's posted SPX levels
+- Expected Move: the options-implied price range by each expiration (see the
+  [Expected Move Indicator](../expected-move/index.md) page)
 - RSI, MACD and Average True Range in their own panes
 - Volume
 

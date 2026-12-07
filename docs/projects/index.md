@@ -65,6 +65,16 @@ The ones you can download also have a getting-started guide and screenshots.
   [:material-play-circle: Try it live](/stop-simulator.html){ target=_blank rel=noopener } ·
   :material-lock-outline: Private project
 
+- :material-chart-bell-curve:{ .lg .middle } **Expected Move Indicator**
+
+  ---
+
+  A Desktop Charts indicator that draws the price range the options market expects by each expiration.
+
+  [:octicons-arrow-right-24: Overview](expected-move/index.md) ·
+  [:material-download: Get Desktop Charts](https://github.com/trader-larry/desktop-charts/releases/latest){ target=_blank rel=noopener } ·
+  [:fontawesome-brands-github: Code](https://github.com/trader-larry/desktop-charts/blob/main/public/js/indicators.js){ target=_blank rel=noopener }
+
 </div>
 
 <!--
