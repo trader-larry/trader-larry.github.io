@@ -4,6 +4,9 @@ hide:
   - toc
 ---
 
+<!-- WELCOME SECTION: hidden for now (Dec 2026). To bring it back, delete this
+     comment's first and last lines so the text below shows again.
+
 # Welcome
 
 ... to my 'sandbox' where I save and share details about my coding projects. I publish some of the code for my projects on my personal GiHub page-> 
@@ -11,6 +14,12 @@ hide:
 examples with screenshots: answers to common questions: and notes on what's changed. 
 
 I'll also be adding posts here related to stock and options trading as well as dividend investing for income.
+
+-->
+
+<!-- Without an H1 the theme adds a visible "Home" title, so this one is
+     present for search engines and screen readers but hidden on screen. -->
+# Larry's Project Sandbox { .md-visually-hidden }
 
 ## Personal Projects
 
