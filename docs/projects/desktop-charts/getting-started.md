@@ -30,7 +30,9 @@ node --version   # should be v18 or higher
 
 1. Open the [latest release](https://github.com/trader-larry/desktop-charts/releases/latest){ target=_blank rel=noopener }
    and, under **Assets**, download `desktop-charts-vX.Y.Z.zip` (for example
-   `desktop-charts-v1.0.0.zip`). You don't need git or a GitHub account.
+   `desktop-charts-v1.3.0.zip`). You don't need git or a GitHub account.
+   On Windows you can get `desktop-charts-windows-vX.Y.Z.zip` instead, which
+   includes Node.js, so you can skip step 1.
 2. Unzip it (Windows: right-click → **Extract All**; Mac: double-click) and move
    the folder wherever you like.
 3. Start it from inside that folder:
