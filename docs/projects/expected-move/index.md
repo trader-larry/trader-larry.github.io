@@ -10,7 +10,7 @@ far price "should" travel by next Friday, by month end or a year out.
 [:fontawesome-brands-github: View the code](https://github.com/trader-larry/desktop-charts/blob/main/public/js/indicators.js){ .md-button target=_blank rel=noopener }
 [:material-rocket-launch: Desktop Charts setup](../desktop-charts/getting-started.md){ .md-button }
 
-![SPY daily chart with the Expected Move indicator: a green upper bound and red lower bound fan out from the last bar, with dots at Dec 8, Jan 6 and Feb 19 and the bounds ($793.38 and $646.23) on the price axis](../../assets/images/expected-move/1-spy-daily.webp){ .screenshot }
+![SPY daily chart with the Expected Move indicator: a green upper bound and red lower bound fan out from the last bar, with dots at Dec 8, Dec 31, Jan 29 and Feb 26 and the bounds ($793.69 and $646.49) on the price axis](../../assets/images/expected-move/1-spy-daily.webp){ .screenshot }
 
 ## At a glance
 
