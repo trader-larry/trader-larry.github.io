@@ -81,6 +81,8 @@ On intraday charts, pick *Nearest* or *1 week* so the range fits on screen.
 
 ![AAPL hourly chart with a one-week expected move: the range starts at the last bar and spreads over the next five trading days](../../assets/images/expected-move/3-aapl-hourly-one-week.webp){ .screenshot loading=lazy }
 
+![AAPL hourly chart with a one-week expected move: the range starts at the last bar and spreads over the next five trading days](../../assets/images/aapl_intraday_chart_expected_move.png)
+
 ## FAQ
 
 ??? question "Will price stay inside the range?"
