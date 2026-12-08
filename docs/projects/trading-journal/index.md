@@ -95,9 +95,12 @@ results by day, week, month and year.
 ## Everything in one app
 
 The app's own sitemap gives a sense of its size: trading activity, eleven
-reports, and account management, all from the same menu.
+reports (two of them for dividends), and account management, all from the
+same menu. Indented grey items are the detail pages one level down, such as
+a single trade, day, week, month, symbol, strategy or tag, which you reach by
+clicking a row in the report above them.
 
-![Application Sitemap: Trading Activity, Analytics and Reports, and Account Management columns](../../assets/images/trading-journal/sitemap.webp){ .screenshot loading=lazy }
+![Application Sitemap in four groups: Trading Activity, Dividends, Analytics and Reports, and Account Management, with detail pages such as Trade Detail and Daily Detail indented under the pages that open them](../../assets/images/trading-journal/sitemap.webp){ .screenshot loading=lazy }
 
 !!! note
     This is a personal record-keeping tool, not investment advice. The numbers
