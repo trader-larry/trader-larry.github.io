@@ -7,11 +7,18 @@ strategies, and keeps score of every idea you track, so you can see which
 strategies actually hold up. It only reads market data. It never places or
 tracks real trades.
 
-[:material-download: Download (ZIP)](https://github.com/trader-larry/strategy-lab/archive/refs/heads/main.zip){ .md-button .md-button--primary target=_blank rel=noopener }
+[:material-download: Download](https://github.com/trader-larry/strategy-lab/releases/latest){ .md-button .md-button--primary target=_blank rel=noopener }
 [:fontawesome-brands-github: View on GitHub](https://github.com/trader-larry/strategy-lab){ .md-button target=_blank rel=noopener }
 [:material-rocket-launch: Get started](#get-started){ .md-button }
 
 ![Strategy Lab's Quick Ideas tab for AAPL: the price, a 30-day expected move bar from 223.14 to 252.86, Bullish selected, and cards for a call, call spread, bull put spread, short put and DITM buy-write, each with max loss, max gain and PoP](../../assets/images/strategy-lab/1-quick-ideas.webp){ .screenshot }
+
+## Latest release
+
+**[v0.1.0](https://github.com/trader-larry/strategy-lab/releases/tag/v0.1.0){ target=_blank rel=noopener }**, released December 9, 2026, the first
+public version. On the [latest release](https://github.com/trader-larry/strategy-lab/releases/latest){ target=_blank rel=noopener } page,
+under **Assets**, choose **Source code (zip)**. You don't need git or a GitHub
+account. Then follow [Get started](#get-started).
 
 ## At a glance
 
@@ -21,7 +28,7 @@ tracks real trades.
 | **Runs on** | Windows, Mac or Linux, with [Node.js](https://nodejs.org){ target=_blank rel=noopener } 18 or newer. No npm packages to install |
 | **Market data** | tastytrade (live) with your own API login, or free delayed Yahoo Finance prices with model option prices |
 | **Your data** | Strategies, watchlists and tracked ideas are JSON files in a `data` folder next to the app |
-| **Version** | 0.1.0, first public version (December 2026). No packaged release yet |
+| **Latest version** | [v0.1.0](https://github.com/trader-larry/strategy-lab/releases/tag/v0.1.0){ target=_blank rel=noopener }, December 9, 2026 |
 | **License** | MIT |
 
 ## What's in it
@@ -128,10 +135,12 @@ market data.
 
 1. Install [Node.js](https://nodejs.org){ target=_blank rel=noopener } 18 or
    newer (the LTS version).
-2. [Download the ZIP](https://github.com/trader-larry/strategy-lab/archive/refs/heads/main.zip){ target=_blank rel=noopener }
-   and unzip it anywhere.
-3. Start it:
-    - **Windows:** double-click `start-windows.bat`.
+2. Go to the [latest release](https://github.com/trader-larry/strategy-lab/releases/latest){ target=_blank rel=noopener }
+   and, under **Assets**, download **Source code (zip)**.
+3. Unzip it and start it:
+    - **Windows:** before you unzip, right-click the ZIP → **Properties** →
+      tick **Unblock** → **OK**, otherwise Smart App Control may block the
+      start file. Then unzip it and double-click `start-windows.bat`.
     - **Mac:** right-click `start-mac.command` → **Open** the first time, then
       double-click it after that.
     - **Anything else:** run `node server.js` in the folder, then open

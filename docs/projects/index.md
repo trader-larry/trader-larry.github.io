@@ -82,7 +82,7 @@ The ones you can download also have a getting-started guide and screenshots.
   Options trade ideas from the expected move, a strategy scanner and a paper idea tracker.
 
   [:octicons-arrow-right-24: Overview](strategy-lab/index.md) ·
-  [:material-download: Download](https://github.com/trader-larry/strategy-lab/archive/refs/heads/main.zip){ target=_blank rel=noopener } ·
+  [:material-download: Download](https://github.com/trader-larry/strategy-lab/releases/latest){ target=_blank rel=noopener } ·
   [:fontawesome-brands-github: Repo](https://github.com/trader-larry/strategy-lab){ target=_blank rel=noopener }
 
 </div>
