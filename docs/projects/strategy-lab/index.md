@@ -71,17 +71,19 @@ automatically.
 
 ![The Strategies tab with two saved strategies side by side, each with its trade, price, watchlist, DTE range, short strike set by the expected move, wing width and filters such as minimum PoP and minimum credit](../../assets/images/strategy-lab/4-strategies.webp){ .screenshot loading=lazy }
 
-The starter strategies include scans for:
+**Add the starter strategies** on the Strategies tab loads eight ready-made
+strategies:
 
-- **DITM buy-write:** buy 100 shares and sell a call 10 to 30% in the money,
-  20 to 60 days out, ranked by return per year.
-- **Cash-secured put:** sell a put 10 to 30% out of the money, 20 to 60 days
-  out, with a delta and return-per-year filter.
-- **Conversion:** long stock, long put and short call at the same strike for a
-  locked-in return, counting dividends and flagging early assignment risk.
-- **Ratio Super Bull (RSB):** a LEAP structure that screens each stock first
-  (distance from the 52-week high, 5-day move, ATR and a "turned up" check)
-  before pricing the trade.
+| Starter strategy | Trade | Rules |
+|---|---|---|
+| **Bull put at the expected move** | Bull put spread | Short put at the lower edge of the expected move, long put one strike below, 20 to 45 days out, PoP 70%+, credit $0.50+ |
+| **Bear call at the expected move** | Bear call spread | Short call at the upper edge of the expected move, 20 to 45 days out, PoP 70%+, credit $0.50+ |
+| **Iron condor, high IV** | Iron condor | 30 to 50 days out, wings two strikes wide, IV rank 30%+, PoP 50%+, skips earnings |
+| **Call spread to the upper edge** | Call debit spread | Buys the at-the-money call, sells the call at the upper edge, 20 to 45 days out, reward/risk 1.2+, IV rank under 50% |
+| **DITM Buy-Write** | 100 shares + short call | Calls 10 to 30% in the money, 20 to 60 days out, return 12%+ a year, ranked by return per year |
+| **Cash-Secured Put** | Short put | Puts 10 to 30% out of the money, 20 to 60 days out, delta 0.50 or less, return 12%+ a year |
+| **Conversion** | Shares + long put + short call | Same strike within 15% of the price, 7 to 60 days out, a locked-in return of 12%+ a year and above the risk-free rate, counting dividends and flagging early assignment risk |
+| **RSB (Ratio Super Bull)** | +1 call, −1 call, −2 puts | Screens for stocks 3 to 30% off their 52-week high that have turned up, then prices a LEAP: long call at the money, short call at the 52-week high, two short puts for a credit of about 20% of the max profit |
 
 Every number in every strategy can be edited.
 
