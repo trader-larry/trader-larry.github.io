@@ -75,6 +75,16 @@ The ones you can download also have a getting-started guide and screenshots.
   [:material-download: Get Desktop Charts](https://github.com/trader-larry/desktop-charts/releases/latest){ target=_blank rel=noopener } ·
   [:fontawesome-brands-github: Code](https://github.com/trader-larry/desktop-charts/blob/main/public/js/indicators.js){ target=_blank rel=noopener }
 
+- :material-flask-outline:{ .lg .middle } **Strategy Lab**
+
+  ---
+
+  Options trade ideas from the expected move, a strategy scanner and a paper idea tracker.
+
+  [:octicons-arrow-right-24: Overview](strategy-lab/index.md) ·
+  [:material-download: Download](https://github.com/trader-larry/strategy-lab/releases/latest){ target=_blank rel=noopener } ·
+  [:fontawesome-brands-github: Repo](https://github.com/trader-larry/strategy-lab){ target=_blank rel=noopener }
+
 </div>
 
 <!--
