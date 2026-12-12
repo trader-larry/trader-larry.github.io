@@ -46,14 +46,15 @@ The ones you can download also have a getting-started guide and screenshots.
   [:octicons-arrow-right-24: Overview](glucose-bp-tracker/index.md) ·
   [:material-content-copy: Make a copy](https://docs.google.com/spreadsheets/d/1J_bY75l3lpX58nFIZ6s7qPdWlIvQP-N6-yO-DtF-Wfg/copy){ target=_blank rel=noopener }
 
-- :material-notebook-edit-outline:{ .lg .middle } **Trading Journal**
+- :material-notebook-edit-outline:{ .lg .middle } **Trader-Log**
 
   ---
 
-  My private options trading journal: broker imports, a P&L calendar and reports by symbol, strategy and tag.
+  A free Windows trading journal: broker imports, a P&L calendar and reports by symbol, strategy and tag.
 
-  [:octicons-arrow-right-24: Overview](trading-journal/index.md) ·
-  :material-lock-outline: Private project
+  [:octicons-arrow-right-24: Overview](trader-log/index.md) ·
+  [:material-download: Download](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener } ·
+  [:fontawesome-brands-github: Repo](https://github.com/trader-larry/trader-log){ target=_blank rel=noopener }
 
 - :material-stairs-up:{ .lg .middle } **Ratchet Stop Simulator**
 
