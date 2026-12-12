@@ -133,9 +133,14 @@ nav:
           - Symbols, strategies and tags: projects/trading-journal/breakdowns.md
           - Dividends and income: projects/trading-journal/dividends.md
           - FAQ: projects/trading-journal/faq.md
+      - Strategy Lab:
+          - projects/strategy-lab/index.md
+          - Getting started: projects/strategy-lab/getting-started.md
+          - Features: projects/strategy-lab/features.md
+          - Screenshots: projects/strategy-lab/screenshots.md
+          - FAQ: projects/strategy-lab/faq.md
       - Ratchet Stop Simulator: projects/ratchet-stop-simulator/index.md
       - Expected Move Indicator: projects/expected-move/index.md
-      - Strategy Lab: projects/strategy-lab/index.md
   - Trading: /blog/category/trading/   # absolute link so it works from every page
   - Blog:
       - blog/index.md
