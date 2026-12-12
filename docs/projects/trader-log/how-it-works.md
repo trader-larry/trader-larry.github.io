@@ -10,7 +10,7 @@ Each broker account gets its own row, with how many executions it holds and
 when it was last updated. The **Actions** menu uploads a CSV, adds a single
 execution by hand, shows the upload history, or renames or deletes the account.
 
-![Account Management in light mode: two Schwab demo accounts with the Actions menu open](../../assets/images/trader-log/accounts.webp){ .screenshot loading=lazy }
+![Account Management in dark mode: two Schwab demo accounts with the Actions menu open](../../assets/images/trader-log/accounts.webp){ .screenshot loading=lazy }
 
 ## 2. Import a broker CSV
 

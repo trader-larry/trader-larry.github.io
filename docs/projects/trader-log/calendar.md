@@ -8,19 +8,25 @@ click into any day for the detail.
 Each trading day shows its net P&L and number of trades, with a weekly total in
 the last column and a monthly total in the corner. **Show Grid Text** and
 **Show Trade Count** turn the numbers on or off for a cleaner view, and it
-follows the app's light or dark mode.
+follows the app's light or dark mode. The layout fits the dates you pick: a
+single month fills the page with large day cells, two months sit side by side,
+and a full year shows as three rows of four months.
 
 === "Year"
 
     ![Trade Calendar for the year to date: twelve months of green and red days with monthly totals](../../assets/images/trader-log/calendar-year.webp){ .screenshot loading=lazy }
 
-=== "Three months"
+=== "One month"
 
-    ![Trade Calendar for September to November 2026 in dark mode with daily P&L, trade counts and weekly totals](../../assets/images/trader-log/calendar-month.webp){ .screenshot loading=lazy }
+    ![Trade Calendar for November 2026 in dark mode: one large month with daily P&L, trade counts and weekly totals](../../assets/images/trader-log/calendar-one-month.webp){ .screenshot loading=lazy }
+
+=== "Two months"
+
+    ![Trade Calendar for October and November 2026 side by side in dark mode](../../assets/images/trader-log/calendar-two-months.webp){ .screenshot loading=lazy }
 
 === "Light mode"
 
-    ![Trade Calendar for September to November 2026 in light mode](../../assets/images/trader-log/calendar-light.webp){ .screenshot loading=lazy }
+    ![Trade Calendar for November 2026 in light mode](../../assets/images/trader-log/calendar-light.webp){ .screenshot loading=lazy }
 
 ## One day in detail
 
