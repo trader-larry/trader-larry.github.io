@@ -125,14 +125,15 @@ nav:
           - Features: projects/glucose-bp-tracker/features.md
           - Screenshots: projects/glucose-bp-tracker/screenshots.md
           - FAQ: projects/glucose-bp-tracker/faq.md
-      - Trading Journal:
-          - projects/trading-journal/index.md
-          - How it works: projects/trading-journal/how-it-works.md
-          - Calendar and daily review: projects/trading-journal/calendar.md
-          - Performance reports: projects/trading-journal/reports.md
-          - Symbols, strategies and tags: projects/trading-journal/breakdowns.md
-          - Dividends and income: projects/trading-journal/dividends.md
-          - FAQ: projects/trading-journal/faq.md
+      - Trader-Log:
+          - projects/trader-log/index.md
+          - Getting started: projects/trader-log/getting-started.md
+          - How it works: projects/trader-log/how-it-works.md
+          - Calendar and daily review: projects/trader-log/calendar.md
+          - Performance reports: projects/trader-log/reports.md
+          - Symbols, strategies and tags: projects/trader-log/breakdowns.md
+          - Dividends and income: projects/trader-log/dividends.md
+          - FAQ: projects/trader-log/faq.md
       - Strategy Lab:
           - projects/strategy-lab/index.md
           - Getting started: projects/strategy-lab/getting-started.md
