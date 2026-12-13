@@ -24,24 +24,35 @@ NOTE: This trade logging/tracking app currently has no note-taking/journaling fe
 
 ## Latest release
 
-**[v2.0.0](https://github.com/trader-larry/trader-log/releases/tag/v2.0.0){ target=_blank rel=noopener }**, released December 12, 2026, the first public release.
+**[v2.1.0](https://github.com/trader-larry/trader-log/releases/tag/v2.1.0){ target=_blank rel=noopener }**, released December 13, 2026.
 Under **Assets** on the [latest release](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener } page,
-download `TraderLog-v2.0.0-windows.zip` (62 MB). Python and everything the app
+download `TraderLog-v2.1.0-windows.zip` (62 MB). Python and everything the app
 uses are inside it, so there's nothing else to install, and you don't need git
 or a GitHub account. Then follow [Getting started](getting-started.md).
 
-What's in it:
+What's new:
 
-- **A Windows app you download:** unzip it and double-click `TraderLog.exe`.
-  A banner in the app tells you when a newer version is out.
-- **Welcome screen:** on first start, choose where to keep your data: on this
-  PC, or in your own Google Drive to use the same journal on more than one PC.
-- **One owner per copy:** a Settings page to change your password, optional
-  two-factor login with backup codes, and a password reset that proves you own
-  the PC instead of needing an email.
-- **New look:** a side menu that folds down to icons, and on reports, **Download
-  image**, **Download PDF** and a **Share view** that hides trade counts and
-  your average and biggest wins and losses, so a screenshot is safe to post.
+- **Try the demo:** a button on the welcome screen and in Settings opens a
+  separate copy of the app full of made-up trades, in its own window and data
+  folder, so you can look around before importing anything.
+- **Sample files:** two made-up Schwab CSVs you can import to see how an
+  upload works. The welcome screen and the Upload page link to them.
+
+??? note "Earlier releases"
+    - **v2.0.1 to v2.0.3** (December 12 and 13, 2026): a Quit button that saves
+      and closes cleanly, a one-month calendar that fills the page, dark mode
+      fixes on the Accounts page, and brighter side-menu icons.
+    - **v2.0.0** (December 12, 2026), the first public release:
+      - **A Windows app you download:** unzip it and double-click `TraderLog.exe`.
+        A banner in the app tells you when a newer version is out.
+      - **Welcome screen:** on first start, choose where to keep your data: on this
+        PC, or in your own Google Drive to use the same journal on more than one PC.
+      - **One owner per copy:** a Settings page to change your password, optional
+        two-factor login with backup codes, and a password reset that proves you own
+        the PC instead of needing an email.
+      - **New look:** a side menu that folds down to icons, and on reports, **Download
+        image**, **Download PDF** and a **Share view** that hides trade counts and
+        your average and biggest wins and losses, so a screenshot is safe to post.
 
 See the [full release notes](https://github.com/trader-larry/trader-log/releases){ target=_blank rel=noopener } for every change.
 
@@ -56,7 +67,7 @@ I wanted a place to store my trade executions and view the reports I wanted to s
 | | |
 |---|---|
 | **Runs on** | Windows, as a desktop app that opens in your browser at `127.0.0.1` |
-| **Latest version** | [v2.0.0](https://github.com/trader-larry/trader-log/releases/tag/v2.0.0){ target=_blank rel=noopener }, December 12, 2026 ([download](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }) |
+| **Latest version** | [v2.1.0](https://github.com/trader-larry/trader-log/releases/tag/v2.1.0){ target=_blank rel=noopener }, December 13, 2026 ([download](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }) |
 | **Brokers** | CSV imports from Fidelity, Schwab, tastytrade and E\*Trade, set up for the strategies I trade |
 | **Trades** | Option spreads and iron condors, stock, and dividends |
 | **Accounts** | Several accounts, viewed one at a time or combined |

@@ -8,7 +8,7 @@ internet for live prices and page styling.
 
 Open the [latest release](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }
 and, under **Assets**, download `TraderLog-vX.Y.Z-windows.zip` (for example
-`TraderLog-v2.0.0-windows.zip`). You don't need git or a GitHub account.
+`TraderLog-v2.1.0-windows.zip`). You don't need git or a GitHub account.
 
 !!! warning "Not the green Code button"
     The green **Code** button and the "Source code" files on the release page
@@ -39,12 +39,35 @@ The first time, the welcome screen asks where to keep your data:
 
 Then you create your account. Each copy of the app has one owner.
 
-!!! tip "Just looking? Try the demo first"
-    Click **Try the demo** at the bottom of the welcome screen (or later in
-    **Settings**). A second copy of the app opens in its own window, already
-    filled with about eight months of made-up trades, the same ones you see in
-    these screenshots. It keeps its data in its own folder, so it never mixes
-    with your real trades. Close its DEMO window to quit it.
+## Try the demo (optional)
+
+Want to look around before importing your own trades? The demo opens a
+separate copy of the app filled with about eight months of made-up option
+spreads, iron condors and dividends, the same ones you see in these
+screenshots. It has its own window and its own data folder
+(`%APPDATA%\TradingJournal-demo`), so it never mixes with your real trades.
+
+**On first start:** click **Try the demo** under **Just looking?** at the
+bottom of the welcome screen. You can still create your own account there
+afterwards.
+
+![Trader-Log welcome screen: choose where to keep your data, then a Just looking? section with a Try the demo button and links to sample Schwab files](../../assets/images/trader-log/welcome-try-demo.webp){ .screenshot }
+
+**Any time later:** open **Settings** (the gear button next to **Light** at the bottom of the
+side menu) and click **Open the demo** in the **Demo** box.
+
+![Trader-Log Settings page with the Change password, Two-factor login, Your data and Demo boxes; the Demo box has an Open the demo button](../../assets/images/trader-log/settings-open-demo.webp){ .screenshot }
+
+A second black window marked DEMO opens, and the demo opens in a new browser
+tab, already logged in. A purple **Trader-Log DEMO** badge in the top corner
+shows you're in the demo. The first start takes about 15 seconds while it
+makes the trades.
+
+![The demo copy of Trader-Log: the dashboard full of made-up trades in the Demo Brokerage and Demo IRA accounts, with a purple Trader-Log DEMO badge in the top right corner](../../assets/images/trader-log/demo-window.webp){ .screenshot }
+
+To quit the demo, close its DEMO window. Your own app keeps running. To start
+over with a fresh set of made-up trades, delete the `TradingJournal-demo`
+folder before you open the demo again.
 
 ## If Windows warns you
 
