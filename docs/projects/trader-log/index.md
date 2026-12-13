@@ -1,6 +1,6 @@
 # Trader-Log
 
-A free Windows app for options and stock traders that I also use for my
+A free Windows app (with the ability to also run on a Mac) for options and stock traders that I also use for my
 own trading. No APi needed to run, and it has no live access to any broker accounts for added security reasons.
 A user imports their trade history from a broker's CSV exports, auto-merges
 separate option legs into one spread per trade, and turns them into a P&L
