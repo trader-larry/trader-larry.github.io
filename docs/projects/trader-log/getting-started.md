@@ -39,6 +39,13 @@ The first time, the welcome screen asks where to keep your data:
 
 Then you create your account. Each copy of the app has one owner.
 
+!!! tip "Just looking? Try the demo first"
+    Click **Try the demo** at the bottom of the welcome screen (or later in
+    **Settings**). A second copy of the app opens in its own window, already
+    filled with about eight months of made-up trades, the same ones you see in
+    these screenshots. It keeps its data in its own folder, so it never mixes
+    with your real trades. Close its DEMO window to quit it.
+
 ## If Windows warns you
 
 The app is free and not code-signed (signing costs money every year), so
@@ -58,6 +65,14 @@ to check your download wasn't altered.
 Go to **Accounts/Upload**, add an account for each broker account, and upload
 the CSV you exported from your broker. [How it works](how-it-works.md) walks
 through it.
+
+Want to see an import before using your own file? Download a made-up Schwab
+file, either the
+[brokerage](https://github.com/trader-larry/trader-log/raw/main/samples/demo-schwab-brokerage.csv){ target=_blank rel=noopener }
+or the [IRA](https://github.com/trader-larry/trader-log/raw/main/samples/demo-schwab-ira.csv){ target=_blank rel=noopener }
+one (the welcome screen and the Upload page link to them too). Add an account
+with broker **Schwab** and upload it. Delete that account again before you
+import your real trades.
 
 ## Updating to a new version
 
