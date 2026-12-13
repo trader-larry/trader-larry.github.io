@@ -129,7 +129,7 @@ I wanted a place to store my trade executions and view the reports I wanted to s
 
 ## Everything in one app
 
-The app's own sitemap gives a sense of its size: trading activity, 10+ rports, including a dividend report and account management features, 
+The app's own sitemap gives a sense of its size: trading activity, 10+ reports, including a dividend report and account management features, 
 all from the same menu. Indented grey items are the detail pages one level down, such as
 a single trade, day, week, month, symbol, strategy or tag reports, which you reach by
 clicking a row in the report above them.
