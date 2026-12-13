@@ -32,6 +32,7 @@ and a full year shows as three rows of four months.
 
 Clicking a day opens its own page: the symbols traded, P&L and contracts by
 symbol, the day's win rate and profit factor, and every trade from that day.
+Click **+** on a merged spread to see its legs, like on the Dashboard.
 
 ![Daily Trading Overview for November 27: charts by symbol, stat cards and the day's trades](../../assets/images/trader-log/daily-detail.webp){ .screenshot loading=lazy }
 

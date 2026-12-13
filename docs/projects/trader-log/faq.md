@@ -9,9 +9,11 @@
     permission.
 
 ??? question "Does it run on a Mac?"
-    The download is a Windows app. The code is
-    [on GitHub](https://github.com/trader-larry/trader-log){ target=_blank rel=noopener },
-    but it's built and tested for Windows.
+    Yes, from the code. The download is a Windows app, but since v2.2.0 the
+    [code on GitHub](https://github.com/trader-larry/trader-log){ target=_blank rel=noopener }
+    runs on macOS too: install Python 3.12 and double-click `TraderLog.command`.
+    [On a Mac](getting-started.md#on-a-mac) has the steps. The Google Drive
+    option on the welcome screen is Windows-only.
 
 ??? question "Is this real trading data?"
     No. Every screenshot comes from the app's demo mode, filled with made-up
