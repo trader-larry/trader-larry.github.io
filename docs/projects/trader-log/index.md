@@ -1,12 +1,13 @@
 # Trader-Log
 
 A free Windows app for options and stock traders that I also use for my
-own trading. It imports trade history from your broker's CSV exports, auto-merges
+own trading. No APi needed to run, and it has no live access to any broker accounts for added security reasons.
+A user imports their trade history from a broker's CSV exports, auto-merges
 separate option legs into one spread per trade, and turns them into a P&L
 calendar, daily to yearly reports and recaps, and breakdowns by symbol,
 strategy, tag and dividend income. Only some trade types auto-merge, while other 
 types are listed on the main Dashboard and in an Open Positions Report that can be merged with a few 
-clicks of a mouse. Everything runs on your own PC and opens in your browser.
+clicks of a mouse. Everything runs on your own PC and opens in your browser. 
 
 NOTE: This trade logging/tracking app currently has no note-taking/journaling feature, which is by design. 
 
@@ -48,7 +49,7 @@ See the [full release notes](https://github.com/trader-larry/trader-log/releases
 
 <!-- Placeholder written for Larry: replace with your own story. -->
 
-I wanted a place to store my trade executions and view the reports I wanted to see based on my trading strategies. I used commerically available trade tracking/journaling apps in the past, but any time an issue came up with importing a csv file not working, or wanting to see a specific report not available, the only solution was to submit a support request and wait to see what the response was. Once I started working on this app in late 2025, it allowed me to add customized reports to view whatever I wanted, without waiting to see whether it was going to be added or not. 
+I wanted a place to store my trade executions and view the reports I wanted to see based on my trading strategies. I used commerically available trade tracking/journaling apps in the past, but any time an issue came up with importing a csv file not working, or wanting to see a specific report not available, the only solution was to submit a support request and wait to see what the response was. Once I started working on this app in late 2025, it allowed me to add customized reports to view whatever I wanted, without waiting to see whether it was going to be added or not. I originally hosted the app live on a server, and have since moved it to be run on a lcoal pc/laptop, with the option to store the trade database in a personal Google Drive account so it can be accessed on a personal pc/laptop from anywhere with internet access. 
 
 ## At a glance
 
