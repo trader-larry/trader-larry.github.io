@@ -8,7 +8,7 @@ internet for live prices and page styling.
 
 Open the [latest release](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }
 and, under **Assets**, download `TraderLog-vX.Y.Z-windows.zip` (for example
-`TraderLog-v2.0.0-windows.zip`). You don't need git or a GitHub account.
+`TraderLog-v2.1.0-windows.zip`). You don't need git or a GitHub account.
 
 !!! warning "Not the green Code button"
     The green **Code** button and the "Source code" files on the release page
