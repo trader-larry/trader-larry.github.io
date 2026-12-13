@@ -36,6 +36,17 @@ I'll also be adding posts here related to stock and options trading as well as d
   [:octicons-arrow-right-24: Read more](projects/trader-log/index.md) ·
   [:material-download: Download](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }
 
+- :material-flask-outline:{ .lg .middle } **Strategy Lab**
+
+  ---
+
+  Options trade ideas sized to the expected move: pick bullish, neutral or
+  bearish and get spreads, short puts and buy-writes with max loss, max gain
+  and PoP, plus a strategy scanner and a paper tracker that keeps score.
+
+  [:octicons-arrow-right-24: Read more](projects/strategy-lab/index.md) ·
+  [:fontawesome-brands-github: View on GitHub](https://github.com/trader-larry/strategy-lab){ target=_blank rel=noopener }
+
 - :material-chart-line:{ .lg .middle } **Dividend Dashboard**
 
   ---
@@ -88,17 +99,6 @@ I'll also be adding posts here related to stock and options trading as well as d
 
   [:octicons-arrow-right-24: Read more](projects/expected-move/index.md) ·
   [:material-download: Get Desktop Charts](https://github.com/trader-larry/desktop-charts/releases/latest){ target=_blank rel=noopener }
-
-- :material-flask-outline:{ .lg .middle } **Strategy Lab**
-
-  ---
-
-  Options trade ideas sized to the expected move: pick bullish, neutral or
-  bearish and get spreads, short puts and buy-writes with max loss, max gain
-  and PoP, plus a strategy scanner and a paper tracker that keeps score.
-
-  [:octicons-arrow-right-24: Read more](projects/strategy-lab/index.md) ·
-  [:fontawesome-brands-github: View on GitHub](https://github.com/trader-larry/strategy-lab){ target=_blank rel=noopener }
 
 - :material-heart-pulse:{ .lg .middle } **Glucose and Blood Pressure Tracker**
 
