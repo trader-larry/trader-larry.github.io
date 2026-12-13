@@ -2,13 +2,14 @@
 
 A five-minute setup on a Windows PC. Python and everything the app uses are
 inside the download, so there's nothing else to install. The app needs the
-internet for live prices and page styling.
+internet for live prices and page styling. On a Mac? Skip to
+[On a Mac](#on-a-mac).
 
 ## 1. Download the zip
 
 Open the [latest release](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }
 and, under **Assets**, download `TraderLog-vX.Y.Z-windows.zip` (for example
-`TraderLog-v2.1.0-windows.zip`). You don't need git or a GitHub account.
+`TraderLog-v2.2.0-windows.zip`). You don't need git or a GitHub account.
 
 !!! warning "Not the green Code button"
     The green **Code** button and the "Source code" files on the release page
@@ -97,10 +98,38 @@ one (the welcome screen and the Upload page link to them too). Add an account
 with broker **Schwab** and upload it. Delete that account again before you
 import your real trades.
 
+## On a Mac
+
+There's no packaged Mac app, but the code runs as-is on macOS:
+
+1. Install Python 3.12 from [python.org](https://www.python.org/downloads/macos/){ target=_blank rel=noopener }
+   (or `brew install python@3.12`). The Python that comes with macOS is too old.
+2. Download the code from [GitHub](https://github.com/trader-larry/trader-log){ target=_blank rel=noopener }
+   (green **Code** button, then **Download ZIP**, or `git clone`) and put the
+   folder somewhere in your own home folder.
+3. Double-click **`TraderLog.command`**. The first start sets up a private
+   Python folder and installs what the app needs, which takes a few minutes,
+   once. A Terminal window opens (keep it open, and close it to quit) and your
+   browser opens on `http://127.0.0.1:5050`.
+4. Optional: run `bash tools/make_mac_app.sh` once to get a **Trader-Log** app
+   in `~/Applications` that you can open from Launchpad, Spotlight or the Dock.
+
+If macOS says the file "can't be opened because it is from an unidentified
+developer", right-click `TraderLog.command`, choose **Open**, then click
+**Open** again.
+
+On a Mac, your data lives in `~/Library/Application Support/TradingJournal`
+(the demo in `TradingJournal-demo` next to it), and **Try the demo** opens in
+its own Terminal window. The welcome screen's Google Drive option is
+Windows-only, and to update you run `git pull` in the code folder (or download
+the code again) and start the app again. The
+[README](https://github.com/trader-larry/trader-log#running-on-a-mac){ target=_blank rel=noopener }
+has the details.
+
 ## Updating to a new version
 
-When a newer version is out, a banner at the top of the app says so, with a
-download link.
+On Windows, when a newer version is out, a banner at the top of the app says
+so, with a download link.
 
 1. Close the app (close its black window).
 2. Download the new zip, **Unblock** it, and extract it.
