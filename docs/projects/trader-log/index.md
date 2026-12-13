@@ -7,7 +7,7 @@ separate option legs into one spread per trade, and turns them into a P&L
 calendar, daily to yearly reports and recaps, and breakdowns by symbol,
 strategy, tag and dividend income. Only some trade types auto-merge, while other 
 types are listed on the main Dashboard and in an Open Positions Report that can be merged with a few 
-clicks of a mouse. Everything runs on your own PC and opens in your browser. 
+clicks of a mouse. Everything runs on your own PC(Mac) and opens in your browser. 
 
 NOTE: This trade logging/tracking app currently has no note-taking/journaling feature, which is by design. 
 
