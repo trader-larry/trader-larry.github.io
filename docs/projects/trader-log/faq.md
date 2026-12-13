@@ -18,6 +18,13 @@
     trades in two pretend accounts, **Demo Brokerage** and **Demo IRA**. None
     of it is my real trading.
 
+??? question "Can I try it without my own trades?"
+    Yes. Click **Try the demo** on the welcome screen (or in **Settings**) to
+    open a separate copy full of made-up trades, in its own window and data
+    folder. Or import one of the made-up
+    [sample Schwab files](https://github.com/trader-larry/trader-log/tree/main/samples){ target=_blank rel=noopener }
+    into a test account. Either way, your real data isn't touched.
+
 ??? question "Which brokers does it work with?"
     It imports CSV exports from Fidelity, Schwab, tastytrade and E\*Trade.
     Right now the import is set up for the kinds of trades I make (credit
