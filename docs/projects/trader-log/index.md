@@ -1,11 +1,14 @@
 # Trader-Log
 
-A free Windows app for options and stock traders, and the journal I use for my
-own trading. It imports trade history from your broker's CSV exports, merges
-the separate option legs into one spread per trade, and turns them into a P&L
+A free Windows app for options and stock traders that I also use for my
+own trading. It imports trade history from your broker's CSV exports, auto-merges
+separate option legs into one spread per trade, and turns them into a P&L
 calendar, daily to yearly reports and recaps, and breakdowns by symbol,
-strategy, tag and dividend income. Everything runs on your own PC and opens in
-your browser.
+strategy, tag and dividend income. Only some trade types auto-merge, while other 
+types are listed on the main Dashboard and in an Open Positions Report that can be merged with a few 
+clicks of a mouse. Everything runs on your own PC and opens in your browser.
+
+NOTE: This trade logging/tracking app currently has no note-taking/journaling feature, which is by design. 
 
 [:material-download: Download](https://github.com/trader-larry/trader-log/releases/latest){ .md-button .md-button--primary target=_blank rel=noopener }
 [:fontawesome-brands-github: View on GitHub](https://github.com/trader-larry/trader-log){ .md-button target=_blank rel=noopener }
@@ -45,12 +48,7 @@ See the [full release notes](https://github.com/trader-larry/trader-log/releases
 
 <!-- Placeholder written for Larry: replace with your own story. -->
 
-Broker statements show fills, not
-trades. A single credit spread shows up as four separate executions, and none of
-the broker screens told me what I actually wanted to know: which setups,
-tickers and habits make me money and which ones cost me. I wanted one place
-that rebuilds each trade, keeps my notes and tags with it, and shows the
-results by day, week, month and year.
+I wanted a place to store my trade executions and view the reports I wanted to see based on my trading strategies. I used commerically available trade tracking/journaling apps in the past, but any time an issue came up with importing a csv file not working, or wanting to see a specific report not available, the only solution was to submit a support request and wait to see what the response was. Once I started working on this app in late 2025, it allowed me to add customized reports to view whatever I wanted, without waiting to see whether it was going to be added or not. 
 
 ## At a glance
 
@@ -130,10 +128,9 @@ results by day, week, month and year.
 
 ## Everything in one app
 
-The app's own sitemap gives a sense of its size: trading activity, twelve
-reports (two of them for dividends), and account management, all from the
-same menu. Indented grey items are the detail pages one level down, such as
-a single trade, day, week, month, symbol, strategy or tag, which you reach by
+The app's own sitemap gives a sense of its size: trading activity, 10+ rports, including a dividend report and account management features, 
+all from the same menu. Indented grey items are the detail pages one level down, such as
+a single trade, day, week, month, symbol, strategy or tag reports, which you reach by
 clicking a row in the report above them.
 
 ![Application Sitemap in four groups: Trading Activity, Dividends, Analytics and Reports, and Account Management, with detail pages such as Trade Detail and Daily Detail indented under the pages that open them](../../assets/images/trader-log/sitemap.webp){ .screenshot loading=lazy }
