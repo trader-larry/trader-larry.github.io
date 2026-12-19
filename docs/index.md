@@ -115,7 +115,7 @@ I'll also be adding posts here related to stock and options trading as well as d
 
 ## Latest posts
 
-<div id="latest-posts" data-count="2" markdown>
+<div id="latest-posts" data-count="4" markdown>
 
 Progress notes, new features and how-tos live on the [blog](blog/index.md).
 
