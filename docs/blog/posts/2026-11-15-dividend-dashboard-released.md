@@ -1,11 +1,12 @@
 ---
+title: Dividend Dashboard is on GitHub
 date: 2026-11-15
-authors:
-  - larry
 categories:
   - Dividend Dashboard
+draft: false
+authors:
+  - larry
 ---
-
 # Dividend Dashboard is on GitHub
 
 I've published the first version of my
