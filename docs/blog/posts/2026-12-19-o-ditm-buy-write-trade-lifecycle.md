@@ -14,7 +14,9 @@ authors:
 ---
 # O DITM Buy-Write Trade Lifecycle Summary - Entry Sep 25, 2026
 
-**Underlying:** Realty Income Corp (O) | **Status:** Closed Early (call bought back, stock sold)              **Holding Period:** 49 Days (Sep 25, 2026 – Nov 13, 2026)
+  - **Underlying:** Realty Income Corp (O) 
+  - **Status:** Closed Early (call bought back, stock sold)              
+  - **Holding Period:** 49 Days (Sep 25, 2026 – Nov 13, 2026)
 
 | Net Capital Deployed | Initial Downside Cushion | Dividends Collected | Total Net P&amp;L (After Fees) | Return on Net Capital | Annualized Return |
 | --------------------: | ------------------------: | -------------------: | ------------------------------: | ---------------------: | -----------------: |
