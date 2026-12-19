@@ -34,6 +34,10 @@ content:
         label: Date
         type: date
         required: true
+      - name: slug
+        label: URL slug
+        type: string
+        description: Optional. Sets the end of the post's web address. For trade summaries use symbol-strategy-entry date, e.g. o-ditm-buy-write-2026-09-25. Fields not listed here are dropped when the CMS saves a post, so this keeps the slug.
       - name: categories
         label: Categories
         type: select
