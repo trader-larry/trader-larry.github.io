@@ -14,9 +14,9 @@ authors:
 ---
 # NFLX DITM Buy-Write Trade Lifecycle Summary - Entry Oct 21, 2026
 
-  - **Underlying:** Netflix, Inc. (`NFLX`) 
-  - **Status:** Closed via Assignment                                                        
-  - **Holding Period:** 58 Days (`Oct 21, 2026 – Dec 18, 2026`)
+>  - **Underlying:** Netflix, Inc. (`NFLX`) 
+>  - **Status:** Closed via Assignment                                                        
+>  - **Holding Period:** 58 Days (`Oct 21, 2026 – Dec 18, 2026`)
 
 | Net Capital Deployed | Initial Downside Cushion | Total Net P&amp;L (After Fees) | Return on Net Capital | Annualized Return |
 | :-------------------- | :------------------------ | :------------------------------ | :--------------------- | :----------------- |
