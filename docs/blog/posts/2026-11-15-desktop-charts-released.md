@@ -1,11 +1,12 @@
 ---
+title: Desktop Charts is on GitHub
 date: 2026-11-15
-authors:
-  - larry
 categories:
   - Desktop Charts
+draft: false
+authors:
+  - larry
 ---
-
 # Desktop Charts is on GitHub
 
 I've published [Desktop Charts](../../projects/desktop-charts/index.md): a
