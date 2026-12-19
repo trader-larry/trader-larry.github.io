@@ -8,9 +8,10 @@ categories:
 tags:
   - NFLX
 draft: false
+slug: nflx-ditm-buy-write-2026-10-21
 ---
 
-# Deep In-the-Money (DITM) Buy-Write Trade Lifecycle Summary
+# NFLX DITM Buy-Write Trade Lifecycle Summary (Entry Oct 21, 2026)
 
 **Underlying:** Netflix, Inc. (`NFLX`) | **Account:** Brokerage | **Status:** Closed via Assignment | **Holding Period:** 58 Days (`Oct 21, 2026 – Dec 18, 2026`)
 
