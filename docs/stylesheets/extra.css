@@ -57,3 +57,11 @@
 .md-typeset h1.md-visually-hidden + h2 {
   margin-top: 0;
 }
+
+/* Tables: the theme gives every header cell a 5rem (about 100px) minimum width.
+   On a 7-column table that adds up to more than the page is wide, which caused a
+   small sideways scroll bar on the trade summary ledgers. Let columns size to
+   their content instead; wide tables still scroll on phones. */
+.md-typeset table:not([class]) th {
+  min-width: 0;
+}
