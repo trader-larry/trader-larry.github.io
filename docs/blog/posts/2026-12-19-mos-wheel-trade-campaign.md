@@ -24,6 +24,8 @@ authors:
 
 ((more))
 
+*A second, smaller MOS campaign ran alongside this one: [MOS Wheel (Entry Sep 14, 2026)](2026-12-19-mos-wheel-trade-campaign-sep-14.md).*
+
 ---
 
 ## 1. Trade Thesis & Opening Puts (Aug 25 – Oct 12, 2026)
