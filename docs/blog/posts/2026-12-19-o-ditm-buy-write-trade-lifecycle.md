@@ -28,7 +28,7 @@ authors:
 
 ## 1. Initial Opening &amp; Trade Thesis (Sep 25, 2026)
 
-![O daily chart with entry, early exit, and the $52.50 strike in the support zone](../../assets/images/blog/o-buy-write/o-2026-12-19-long-term.webp)
+![O daily chart with entry, early exit, and the $52.50 strike in the support zone, and the $50.00 cost basis](../../assets/images/blog/o-buy-write/o-2026-12-19-long-term.webp)
 
 - **Execution Legs:**
   - **Long Equity:** Bought 100 shares of O @ **$55.41** (−$5,541.00)
