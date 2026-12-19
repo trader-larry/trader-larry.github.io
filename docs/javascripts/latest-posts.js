@@ -37,9 +37,14 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!titleLink) return;
         var time = post.querySelector("time");
         var summary = "";
-        post.querySelectorAll(".md-post__content p").forEach(function (p) {
-          var t = p.textContent.trim();
-          if (!summary && t && t !== "((more))") summary = t;
+        // The summary is the first paragraph, or the first bullet list joined
+        // into one line ("Underlying: ... · Status: ...") when a post opens with a list.
+        post.querySelectorAll(".md-post__content > p, .md-post__content > ul, .md-post__content > ol").forEach(function (el) {
+          if (summary) return;
+          var t = el.tagName === "P"
+            ? el.textContent.trim()
+            : Array.prototype.map.call(el.children, function (li) { return li.textContent.trim(); }).join(" · ");
+          if (t && t !== "((more))") summary = t;
         });
 
         var li = document.createElement("li");
