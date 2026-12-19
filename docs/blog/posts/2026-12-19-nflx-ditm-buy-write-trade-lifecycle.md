@@ -1,6 +1,7 @@
 ---
 title: NFLX DITM Buy-Write Trade Lifecycle Summary (Entry Oct 21, 2026)
 date: 2026-12-19
+slug: nflx-ditm-buy-write-2026-10-21
 categories:
   - Trading
   - Options
