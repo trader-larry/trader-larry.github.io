@@ -1,11 +1,12 @@
 ---
+title: Market Theme Map is on GitHub
 date: 2026-11-24
-authors:
-  - larry
 categories:
   - Market Theme Map
+draft: false
+authors:
+  - larry
 ---
-
 # Market Theme Map is on GitHub
 
 I've published [Market Theme Map](../../projects/market-theme-map/index.md): a
