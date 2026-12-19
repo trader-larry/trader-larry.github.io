@@ -7,6 +7,7 @@ categories:
   - Options
 tags:
   - NFLX
+  - Buy-Write
 draft: false
 authors:
   - larry
