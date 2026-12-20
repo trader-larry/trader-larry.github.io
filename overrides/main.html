@@ -1,0 +1,11 @@
+{#-
+  Theme override, like a WordPress child theme: it extends the theme's own
+  base.html and adds to one block without copying the rest of the template.
+-#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <!-- GoatCounter: simple, cookie-free page view counts (traderlarry.goatcounter.com) -->
+  <script data-goatcounter="https://traderlarry.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{% endblock %}
