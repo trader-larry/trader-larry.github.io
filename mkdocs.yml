@@ -12,6 +12,7 @@ copyright: Copyright &copy; 2026 Larry
 
 theme:
   name: material
+  custom_dir: overrides       # theme overrides (overrides/main.html adds GoatCounter page view counts)
   language: en
   icon:
     logo: material/notebook-edit-outline
