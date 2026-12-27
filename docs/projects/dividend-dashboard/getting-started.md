@@ -29,7 +29,7 @@ python --version   # or python3 --version on a Mac; should be 3.9 or higher
 
 1. Open the [latest release](https://github.com/trader-larry/dividend-dashboard/releases/latest){ target=_blank rel=noopener }
    and, under **Assets**, download `dividend-dashboard-vX.Y.Z.zip` (for example
-   `dividend-dashboard-v1.0.1.zip`). You don't need git or a GitHub account.
+   `dividend-dashboard-v1.1.0.zip`). You don't need git or a GitHub account.
 2. Unzip it (Windows: right-click → **Extract All**; Mac: double-click) and move
    the folder wherever you like.
 3. Start it from inside that folder:

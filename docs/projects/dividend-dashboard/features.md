@@ -16,14 +16,6 @@ position size and income.
 Market value, annual and monthly income, portfolio yield, yield on cost,
 unrealized gain, weighted expense ratio and the next ex-dividend date.
 
-## Income by month and the ex-dividend calendar
-
-Projected income by month, plus a calendar of upcoming ex-dividend and pay
-dates. Click any day to see every symbol on it, with amounts.
-
-Yahoo announces at most one pay date per holding, so the calendar estimates the
-rest as ex-date plus that holding's usual gap (shown as dashed green chips).
-
 ## Detail view
 
 Click any row for a 1-year price chart, dividends per share by year, dividend
@@ -45,7 +37,7 @@ The dashboard calls out:
 
 Tick **Flag** in Edit holdings for anything you're not adding to or are watching
 cautiously. Its symbol is highlighted in amber everywhere: the main table, the
-ex-dividend list and calendar, the overlap panels and the detail view. The
+Calendar tab, the overlap panels and the detail view. The
 **All / Flagged / Not flagged** switch filters the table.
 
 ## Tabs
@@ -92,6 +84,23 @@ and a chart. Monthly and weekly payers count in every month; quarterly,
 semi-annual and annual payers repeat the month of their latest payment.
 **Annual projection by holding** splits the year's income into a stacked bar
 and a list, in **%**, **$** or **Both**.
+
+### Calendar
+
+A full-size month calendar of upcoming ex-dividend and pay dates, with the
+estimated cash for your shares next to each symbol and each pay day's total
+beside the date. Tiles at the top show the next ex-dividend date, the next
+payment, the cash expected in the next 30 days and how many dates that covers.
+Use the arrows to change month, and **All dates / Ex-dividend / Pay dates** to
+show just one kind. Click any day to see every symbol on it, with amounts.
+
+Below it, a table lists every date with its status (announced or estimated),
+payout frequency, amount per share, shares and estimated cash. Show the month
+you're viewing, the next 30 or 90 days, or the next 12 months, and use **Export
+CSV** to save what's listed.
+
+Yahoo announces at most one pay date per holding, so the calendar estimates the
+rest as ex-date plus that holding's usual gap (shown as dashed green chips).
 
 ### Symbol comparison
 
