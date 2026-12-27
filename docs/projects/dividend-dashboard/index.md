@@ -20,23 +20,33 @@ You can also try a read-only live demo with a sample portfolio, online on Render
     plan, which sleeps when nobody has visited for a while, so the first visit
     after a break takes about a minute while it wakes up and loads prices.
 
-![Dividend Dashboard in dark theme, showing summary cards, projected income by month and upcoming ex-dividend dates](../../assets/images/dividend-dashboard/overview.webp){ .screenshot }
+![Dividend Dashboard in dark theme, showing summary cards above the main table of holdings](../../assets/images/dividend-dashboard/overview.webp){ .screenshot }
 
 ## Latest release
 
-**[v1.0.1](https://github.com/trader-larry/dividend-dashboard/releases/tag/v1.0.1){ target=_blank rel=noopener }**, released November 26, 2026. Get
-`dividend-dashboard-v1.0.1.zip` (112 KB) under **Assets** on the
+**[v1.1.0](https://github.com/trader-larry/dividend-dashboard/releases/tag/v1.1.0){ target=_blank rel=noopener }**, released December 27, 2026. Get
+`dividend-dashboard-v1.1.0.zip` (113 KB) under **Assets** on the
 [latest release](https://github.com/trader-larry/dividend-dashboard/releases/latest){ target=_blank rel=noopener } page. You don't need git or a GitHub account.
-Then follow [Getting started](getting-started.md).
+Then follow [Getting started](getting-started.md), or [Updating](getting-started.md#updating) if you already have it.
 
-What's new in v1.0.1:
+What's new in v1.1.0:
 
-- **Easier start on Windows:** double-click `server.py`. Windows Smart App
-  Control doesn't block it the way it can block `run_windows.bat` from a
-  downloaded zip, and the window stays open if something goes wrong at startup
-  so you can read the message.
-- **Update steps on every release page:** the update notice now links to a
-  release page that starts with five numbered steps for updating.
+- **Calendar tab:** ex-dividend and pay dates now have their own tab, with a
+  full-size month calendar that shows the estimated cash for each holding and
+  each pay day. Switch between all dates, ex-dividend dates or pay dates.
+- **Table of every date:** below the calendar, for the month you're viewing, the
+  next 30 or 90 days, or the next 12 months. You can export it to CSV.
+- **More room for your holdings:** the income chart and small dates panel that sat
+  above the tabs are gone, so the main table starts near the top of the page.
+  Income by month is still on the Monthly projections and Summary tabs.
+
+??? note "v1.0.1, easier start on Windows"
+    - **Easier start on Windows:** double-click `server.py`. Windows Smart App
+      Control doesn't block it the way it can block `run_windows.bat` from a
+      downloaded zip, and the window stays open if something goes wrong at startup
+      so you can read the message.
+    - **Update steps on every release page:** the update notice now links to a
+      release page that starts with five numbered steps for updating.
 
 ??? note "v1.0.0, the first downloadable release"
     - **Planning tab:** try what-if allocations, lock a position's dollar amount
@@ -63,7 +73,7 @@ paid API key. This one keeps my holdings on my own machine.
 | | |
 |---|---|
 | **Runs on** | Windows, macOS, Linux (Python 3.9 or newer), or as a read-only demo on [Render](getting-started.md#host-it-on-render-optional)'s free plan |
-| **Latest version** | [v1.0.1](https://github.com/trader-larry/dividend-dashboard/releases/tag/v1.0.1){ target=_blank rel=noopener }, November 26, 2026 ([download](https://github.com/trader-larry/dividend-dashboard/releases/latest){ target=_blank rel=noopener }) |
+| **Latest version** | [v1.1.0](https://github.com/trader-larry/dividend-dashboard/releases/tag/v1.1.0){ target=_blank rel=noopener }, December 27, 2026 ([download](https://github.com/trader-larry/dividend-dashboard/releases/latest){ target=_blank rel=noopener }) |
 | **Data** | Yahoo Finance, cached for 15 minutes; optional `yfinance` fallback |
 | **Your holdings** | A plain `holdings.csv` you can edit in the page or in Excel |
 | **Privacy** | Runs at `http://127.0.0.1:8765`; holdings never leave your computer |
@@ -74,7 +84,9 @@ paid API key. This one keeps my holdings on my own machine.
 
 - **Portfolio tiles:** market value, annual and monthly income, yield, yield on
   cost, unrealized gain, weighted expense ratio and the next ex-dividend date.
-- **Income calendar:** projected income by month plus upcoming ex-dividend and pay dates.
+- **Calendar:** a month view of upcoming ex-dividend and pay dates with estimated
+  cash, plus a table of every date you can export to CSV.
+- **Monthly projections:** the next 12 months of income, by month and by holding.
 - **Strategy & overlap:** what each fund is exposed to, its options strategy, and
   how much your funds' top holdings overlap.
 - **Symbol comparison and Research:** compare up to 10 tickers over 1M to Max,

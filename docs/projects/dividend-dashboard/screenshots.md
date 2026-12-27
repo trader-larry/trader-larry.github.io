@@ -1,12 +1,12 @@
 # Screenshots
 
-All screenshots use the built-in demo data (`python server.py --demo`), so the holdings and dollar amounts are synthetic.
+All screenshots use the built-in demo data (`python server.py --demo`), so the holdings and dollar amounts are synthetic. Overview, Calendar and Summary use the live demo's fuller sample portfolio (24 holdings plus 2 watched, `python server.py --public-demo` with synthetic numbers).
 
 ## Overview
 
-Summary cards, projected income by month and upcoming ex-dividend dates.
+Summary cards, the tabs and the main table.
 
-![Overview tab: Summary cards, projected income by month and upcoming ex-dividend dates](../../assets/images/dividend-dashboard/overview.webp){ .screenshot loading=lazy }
+![Overview: Summary cards, the tabs and the main table](../../assets/images/dividend-dashboard/overview.webp){ .screenshot loading=lazy }
 
 ## Price & fund
 
@@ -28,15 +28,21 @@ Exposure, options strategy and overlap between funds.
 
 ## Holdings & performance
 
-Cost, market value, gain or loss and yield on cost.
+Holdings by size, cost, market value, gain or loss and yield on cost.
 
-![Holdings & performance tab: Cost, market value, gain or loss and yield on cost](../../assets/images/dividend-dashboard/4-holdings-and-performance.webp){ .screenshot loading=lazy }
+![Holdings & performance tab: Holdings by size, cost, market value, gain or loss and yield on cost](../../assets/images/dividend-dashboard/4-holdings-and-performance.webp){ .screenshot loading=lazy }
 
 ## Monthly projections
 
 Next 12 months of income by holding.
 
 ![Monthly projections tab: Next 12 months of income by holding](../../assets/images/dividend-dashboard/5-monthly-projections.webp){ .screenshot loading=lazy }
+
+## Calendar
+
+Ex-dividend and pay dates by month with estimated cash, and a table of every date below.
+
+![Calendar tab: Ex-dividend and pay dates by month with estimated cash, and a table of every date below](../../assets/images/dividend-dashboard/10-calendar.webp){ .screenshot loading=lazy }
 
 ## Symbol comparison
 
@@ -59,7 +65,5 @@ A what-if plan across two accounts, with income by month compared with your port
 ## Summary
 
 A one-page snapshot to save as a PNG or PDF: metric cards, 12-month income, income by payout frequency, allocation donuts, holdings by size and annual projection by holding.
-
-This one uses the live demo's fuller sample portfolio (24 holdings plus 2 watched, `python server.py --public-demo` with synthetic numbers).
 
 ![Summary tab: Metric cards, 12-month income, income by payout frequency, allocation donuts, holdings by size and annual projection by holding](../../assets/images/dividend-dashboard/9-summary-demo.webp){ .screenshot loading=lazy }
