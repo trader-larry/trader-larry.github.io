@@ -37,7 +37,18 @@ both strikes and the net result. Click **+** to see the legs underneath.
 
 ![A merged AMD put credit spread expanded to show its four child executions](../../assets/images/trader-log/merged-spread.webp){ .screenshot loading=lazy }
 
-## 5. Clean up in bulk
+## 5. Check or fix a single trade
+
+Open a trade to see its entry, exit, days held and net P&L in one card, with
+every execution underneath. You can correct an execution's date, quantity or
+price, move the trade to another account, assign a strategy and add tags. The
+date is handy for Fidelity, which books Friday expirations and assignments on
+the following Monday: change it back to Friday and the P&L moves to the right
+day.
+
+![Trade Detail for a closed AMD put credit spread: a summary card with entry, exit, days held and net P&L, the four executions with editable dates, and a Rolled tag](../../assets/images/trader-log/trade-detail.webp){ .screenshot loading=lazy }
+
+## 6. Clean up in bulk
 
 Tick any rows and use **Bulk Actions** to merge or unmerge them, set or clear a
 strategy, move them to another account, or delete them. The **Active Account**

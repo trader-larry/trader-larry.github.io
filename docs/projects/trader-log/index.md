@@ -20,28 +20,42 @@ NOTE: This trade logging/tracking app currently has no note-taking/journaling fe
     made-up trades in two pretend accounts (**Demo Brokerage** and **Demo IRA**),
     not my real trading.
 
-![Account Performance page: the Trader-Log side menu, a cumulative net P&L curve for the year, win, loss, risk and efficiency stats, and the top strategies and symbols](../../assets/images/trader-log/overview.webp){ .screenshot }
+![Account Performance page: the Trader-Log side menu, summary cards, a cumulative net P&L curve and monthly P&L bars for the year, win, loss, risk and efficiency stats, and the top strategies and symbols](../../assets/images/trader-log/overview.webp){ .screenshot }
 
 ## Latest release
 
-**[v2.2.0](https://github.com/trader-larry/trader-log/releases/tag/v2.2.0){ target=_blank rel=noopener }**, released December 13, 2026.
+**[v2.2.8](https://github.com/trader-larry/trader-log/releases/tag/v2.2.8){ target=_blank rel=noopener }**, released December 26, 2026.
 Under **Assets** on the [latest release](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener } page,
-download `TraderLog-v2.2.0-windows.zip` (62 MB). Python and everything the app
+download `TraderLog-v2.2.8-windows.zip` (62 MB). Python and everything the app
 uses are inside it, so there's nothing else to install, and you don't need git
 or a GitHub account. Then follow [Getting started](getting-started.md).
 
-What's new:
+What's new since v2.2.0:
 
-- **Runs on a Mac:** there's no packaged Mac app, but the code now runs on
-  macOS. Double-click `TraderLog.command` and it sets itself up the first time,
-  and an optional shortcut puts **Trader-Log** in Launchpad and the Dock. See
-  [On a Mac](getting-started.md#on-a-mac). Thanks to
-  [jbooker](https://github.com/jbooker){ target=_blank rel=noopener } for this one.
-- **Expand merged trades on more pages:** the **+** on a merged spread now
-  shows its legs on a day's page and a month's report page too, like on the
-  Dashboard.
+- **Summary cards:** gross and net P&L, costs, average per day and green days
+  now sit at the top of the Overview and the daily, weekly and monthly reports,
+  like on the recaps.
+- **More charts:** monthly P&L bars beside the equity curve on the Overview,
+  and an equity curve on the yearly report.
+- **Clearer stats:** hover a stat's name to see how it's calculated. Win and
+  loss percentages show two decimals, break-even trades no longer count as
+  losses, and the Sharpe ratio counts weekdays without a trade.
+- **New trade page:** entry, exit, days held and net P&L in one card, and you
+  can now [correct an execution's date](how-it-works.md#5-check-or-fix-a-single-trade).
+- **Dividends:** the yearly table always shows every year, and the yield page
+  shows an estimated forward yield and is readable in dark mode.
+- **Fixes:** Fidelity call assignments are no longer imported twice, a day's
+  page opens much faster in a large journal, and charts stay inside their boxes
+  in downloaded images and PDFs.
 
 ??? note "Earlier releases"
+    - **v2.2.1 to v2.2.7** (December 14 to 22, 2026): smaller updates that
+      brought most of the changes listed above.
+    - **v2.2.0** (December 13, 2026): runs on a Mac from the code (see
+      [On a Mac](getting-started.md#on-a-mac), thanks to
+      [jbooker](https://github.com/jbooker){ target=_blank rel=noopener }), and
+      the **+** on a merged spread shows its legs on a day's page and a month's
+      report page too.
     - **v2.1.0** (December 13, 2026): a **Try the demo** button on the welcome
       screen and in Settings that opens a separate copy full of made-up trades,
       and two made-up Schwab CSVs to try an import with.
@@ -73,7 +87,7 @@ I wanted a place to store my trade executions and view the reports I wanted to s
 | | |
 |---|---|
 | **Runs on** | Windows, as a desktop app that opens in your browser at `127.0.0.1`. Also runs on a Mac from the code, with Python. |
-| **Latest version** | [v2.2.0](https://github.com/trader-larry/trader-log/releases/tag/v2.2.0){ target=_blank rel=noopener }, December 13, 2026 ([download](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }) |
+| **Latest version** | [v2.2.8](https://github.com/trader-larry/trader-log/releases/tag/v2.2.8){ target=_blank rel=noopener }, December 26, 2026 ([download](https://github.com/trader-larry/trader-log/releases/latest){ target=_blank rel=noopener }) |
 | **Brokers** | CSV imports from Fidelity, Schwab, tastytrade and E\*Trade, set up for the strategies I trade |
 | **Trades** | Option spreads and iron condors, stock, and dividends |
 | **Accounts** | Several accounts, viewed one at a time or combined |
