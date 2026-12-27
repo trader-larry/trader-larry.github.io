@@ -4,32 +4,35 @@ The reports answer "how am I doing?" over any stretch of time. Every report
 uses the same filters at the top (date range, symbol and strategy), and can
 leave dividends out so the numbers show trading results only.
 
-## Daily, weekly and monthly
+## Daily, weekly, monthly and yearly
 
-The three summary reports share one layout: a P&L bar chart with the average
-for the period, then a table with gross P&L, fees, net P&L, number of trades,
+The daily, weekly and monthly summaries share one layout: cards with gross P&L,
+costs, net P&L, average per day and green days, a P&L bar chart, then a table with gross P&L, fees, net P&L, number of trades,
 win rate and average return. The weekly and monthly tables add profit factor
-and a **Report** button that opens that week or month on its own page.
+and a **Report** button that opens that week or month on its own page. The
+yearly report puts a bar per year beside a cumulative equity curve.
 
 === "Daily"
 
-    ![Daily Performance Summary for November: a bar per trading day and a table of daily stats](../../assets/images/trader-log/daily-summary.webp){ .screenshot loading=lazy }
+    ![Daily Performance Summary for November: summary cards, a bar per trading day and a table of daily stats](../../assets/images/trader-log/daily-summary.webp){ .screenshot loading=lazy }
 
 === "Weekly"
 
-    ![Weekly Performance Summary for the year: a bar per week and a table of weekly stats](../../assets/images/trader-log/weekly-summary.webp){ .screenshot loading=lazy }
+    ![Weekly Performance Summary for the year: summary cards, a bar per week and a table of weekly stats](../../assets/images/trader-log/weekly-summary.webp){ .screenshot loading=lazy }
 
 === "Monthly"
 
-    ![Monthly Performance Summary for the year: a bar per month and a table of monthly stats](../../assets/images/trader-log/monthly-summary.webp){ .screenshot loading=lazy }
+    ![Monthly Performance Summary for the year: summary cards, a bar per month and a table of monthly stats](../../assets/images/trader-log/monthly-summary.webp){ .screenshot loading=lazy }
 
 ## Monthly recap
 
-One page per month that I can look back on: gross profit, costs, net P&L,
-dividend income and total income across the top, then the month's equity curve
-and calendar, the full stat cards, and the top 5 strategies and best and worst
-symbols. The recap's calendar includes dividends, so its weekly totals can be
-higher than the main calendar's.
+One page per month that I can look back on: gross P&L, costs, net P&L,
+average per day, green days and the best day across the top, then the month's
+equity curve and calendar, the full stat cards, and the top 5 strategies and
+best and worst symbols. Hover a stat's name to see how it's calculated. The
+recaps count trading results only, so when a month has dividends its totals can
+differ from the main calendar's, which includes them unless you turn on
+**Exclude Dividends**.
 
 ![Monthly Performance Recap for November 2026](../../assets/images/trader-log/monthly-recap.webp){ .screenshot loading=lazy }
 
