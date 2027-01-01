@@ -38,6 +38,16 @@ content:
         label: URL slug
         type: string
         description: Optional. Sets the end of the post's web address. For trade summaries use symbol-strategy-entry date, e.g. o-ditm-buy-write-2026-09-25. Fields not listed here are dropped when the CMS saves a post, so this keeps the slug.
+      - name: description
+        label: Description
+        type: text
+        description: Optional. One or two sentences that show under the title when the link is shared on X, and in search results. Aim for under 160 characters.
+      - name: image
+        label: Preview image
+        type: image
+        description: Optional. The picture on the card when the link is shared on X. Wide pictures work best, since X trims the top and bottom.
+        options:
+          path: docs/assets/images/blog
       - name: categories
         label: Categories
         type: select

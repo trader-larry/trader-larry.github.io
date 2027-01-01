@@ -14,6 +14,8 @@ the repo's **Actions** tab (green check = live).
 3. Open **trader-larry.github.io** (branch **main**), then **Blog posts → Add an entry**.
 4. Fill in **Title**, **Date** and **Categories**. Leave **Draft** ticked if you
    want to save it without publishing.
+   **Description** and **Preview image** (both optional) set what people see when
+   the link is shared on X.
 5. Write the post in the big **Post** box. Use the toolbar (or type `/`) for
    headings, lists, tables and images. **Drag a picture in** or paste a
    screenshot: it's saved in `docs/assets/images/blog/` for you.
@@ -123,6 +125,11 @@ The rest of the post...
 ```
 
 - **date:** the publish date. Posts are sorted by it, newest first.
+- **description:** (optional) one or two sentences shown under the title when the
+  link is shared on X, and in search results. Without it, the site's general
+  description is used.
+- **image:** (optional) the picture on that card, e.g.
+  `../../assets/images/blog/my-chart.png`. Wide pictures work best.
 - **categories:** any name you like, e.g. `Trading`, `Options`, `Dividend Dashboard`.
   A new name automatically gets its own category page. You can list more than one.
 - **tags:** (optional) tickers or topics, e.g. `JNJ`, `SPY`. Each one links to the

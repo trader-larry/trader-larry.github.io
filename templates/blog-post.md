@@ -1,5 +1,6 @@
 ---
 date: 2026-12-01
+description: One or two sentences shown when the link is shared on X.
 authors:
   - larry
 categories:

@@ -6,6 +6,39 @@
 
 {% block extrahead %}
   {{ super() }}
+  {#-
+    Link preview tags for X and other sites. A page's front matter can set
+    `description` and `image` (../../assets/images/... as Pages CMS writes it).
+    With an image the card shows it large; without one it's a text card.
+  -#}
+  {% set meta = page.meta or {} %}
+  {% if page.is_homepage %}
+    {% set preview_title = config.site_name %}
+  {% elif meta.title %}
+    {% set preview_title = meta.title %}
+  {% elif page.title %}
+    {% set preview_title = page.title | striptags %}
+  {% else %}
+    {% set preview_title = config.site_name %}
+  {% endif %}
+  {% set preview_description = meta.description or config.site_description %}
+  <meta property="og:site_name" content="{{ config.site_name | e }}">
+  <meta property="og:type" content="{{ 'article' if meta.date else 'website' }}">
+  <meta property="og:title" content="{{ preview_title | e }}">
+  <meta property="og:description" content="{{ preview_description | e }}">
+  {% if page.canonical_url %}
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  {% endif %}
+  {% if meta.image %}
+  <meta property="og:image" content="{{ config.site_url }}{{ meta.image | replace('../', '') }}">
+  {% endif %}
+  <meta name="twitter:card" content="{{ 'summary_large_image' if meta.image else 'summary' }}">
+  <meta name="twitter:site" content="@_TraderLarry">
+  <meta name="twitter:title" content="{{ preview_title | e }}">
+  <meta name="twitter:description" content="{{ preview_description | e }}">
+  {% if meta.image %}
+  <meta name="twitter:image" content="{{ config.site_url }}{{ meta.image | replace('../', '') }}">
+  {% endif %}
   <!-- GoatCounter: simple, cookie-free page view counts (traderlarry.goatcounter.com) -->
   <script data-goatcounter="https://traderlarry.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 {% endblock %}

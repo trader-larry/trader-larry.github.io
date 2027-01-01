@@ -4,6 +4,10 @@ title: >-
   learned
 date: 2027-01-01
 slug: 2026-trading-summary
+description: >-
+  My 2026 trading review: 250 green days, one red day I caused myself, and what I
+  learned from both.
+image: ../../assets/images/blog/cumulative-pnl-2026-dark.png
 categories:
   - Trading
   - Options
@@ -16,7 +20,7 @@ authors:
 
 I used to post monthly PnL summaries on X with monthly review notes. Earlier this year I stopped and decided to save it for one longer end of year review. These are my trading results across the accounts I trade in, not my overall portfolio returns. Someone can be a great trader and a terrible investor, or the reverse, so I measure the two separately.
 
-![cumulative-pnl-2026-dark.png](../../assets/images/blog/cumulative-pnl-2026-dark.png)
+![Line chart of 2026 cumulative net profit climbing steadily from $0 to about $520,000, with one small drop in early November](../../assets/images/blog/cumulative-pnl-2026-dark.png)
 
 ## The year in numbers
 
@@ -29,7 +33,7 @@ I used to post monthly PnL summaries on X with monthly review notes. Earlier thi
 | Green days / red days | 250 / 1 |
 | Profit factor, after costs | 30.48 |
 
-![calendar-2026-01-01-to-2026-12-31.png](../../assets/images/blog/calendar-2026-01-01-to-2026-12-31.png)
+![Calendar of 2026 trading days, all green except one red day on November 5, with the net profit for each month](../../assets/images/blog/calendar-2026-01-01-to-2026-12-31.png)
 
 I put in the work and traded every day the market was open this year. The blank weekdays on the calendar are market holidays. I even took my laptop with me on vacation and traded for an hour or two while away from home.
 
@@ -41,7 +45,7 @@ I also report dollars instead of a percentage return because a percentage depend
 
 ## It didn’t start this way
 
-![2021_2025_trading_history.jpg](../../assets/images/blog/2021-2025-trading-history.jpg)
+![Chart of my trading results from January 2021 to December 2025: up and down near zero, a fall to about -$108,000 by January 2023, then a climb to just over $100,000](../../assets/images/blog/2021-2025-trading-history.jpg)
 
 For many years, trading both part time and full time, I was a boom-bust trader: a good run, then a bust that gave it all back, over and over again. When I decided to quit working full time, I was determined to break that cycle. I finally did, but in the wrong direction. By the end of 2022 I was down more than $100,000 for the year but determined not to give up.
 
@@ -59,7 +63,7 @@ I wanted to get a head start on the new year by expanding my playbook. I wound u
 
 What made it tempting is that it worked at first. Those off-plan trades made money on each of the first eight days I tried them, a little over $1,200 in all. On the ninth day they lost about $12,500 (boom-bust cycle returned). Out of tens of thousands of trades, that single day made up more than two-thirds of all the money I lost on losing trades this year.
 
-![off_plan_2026_horizontal.png](../../assets/images/blog/off-plan-2026-horizontal.png)
+![October and November 2026 calendars of off-plan trades: eight small green days from $50 to $266, then a loss of $12,513 on November 5](../../assets/images/blog/off-plan-2026-horizontal.png)
 
 *Off-plan trades only. My regular strategies made money on all nine of these days.*
 
@@ -97,7 +101,7 @@ One strategy might need $500K in capital to make $100K in a year, a 20% return. 
 
 Here’s a real example from this year. I started one small account with $2,500, then added $22,500 only to meet the $25,000 minimum for pattern day traders, a rule that has [since been replaced](https://www.finra.org/rules-guidance/notices/26-10). The account made about $33,800. Schwab calls that a 151% return, dividing by my deposits gives 135%, and dividing by the $2,500 I started with gives more than 1,300%. The dollars are the same every time. That’s why I don’t chase percentages.
 
-![schwab-rate-of-return-2026.png](../../assets/images/blog/schwab-rate-of-return-2026.png)
+![Schwab rate of return chart for one account in 2026: 151.24%, compared with 8.34% for the S&P 500, 7.04% for the NASDAQ and 5.62% for the Dow](../../assets/images/blog/schwab-rate-of-return-2026.png)
 
 *One small account. Time-weighted return, calculated by Schwab. Great percentage, but only a small part of my year. The line goes flat in September because I emptied the account to trade mainly in my Roth IRA, for tax reasons.*
 
@@ -123,7 +127,7 @@ A strategy that works today may not work tomorrow. Market cycles change, politic
 
 I saw it this year. My monthly results didn’t rise in a straight line, and nothing outside of my trading explains the change. Strategies that had been working well simply started giving less. I had to prioritize being adaptive throughout the year.
 
-![monthly-pnl-2026-dark.png](../../assets/images/blog/monthly-pnl-2026-dark.png)
+![Bar chart of 2026 net profit by month, peaking in April at about $71,000 and lowest in November at about $5,000](../../assets/images/blog/monthly-pnl-2026-dark.png)
 
 The chart shows it better than I can describe it. April was my best month, and the bars get shorter through the fall. November looks worse than it was because my one red day is in it, but even without that day the trend is clear.
 
@@ -149,7 +153,7 @@ Moving forward, my goals are to keep working on my existing strategies, develop 
 
 Taking a few days off from trading and buying a new office chair is on my list for 2027 also.
 
-![trading-chair.png](../../assets/images/blog/trading-chair.png)
+![My trading desk with two monitors of charts and a worn-out black office chair, its covering peeling off the back](../../assets/images/blog/trading-chair.png)
 
 I’m not posting any of this to tell anyone to trade the way I do. I’m posting it because I have always appreciated hearing from other traders that a year like this was possible. Early on, reading the *Market Wizards* books was my way to dream about what was possible in trading.
 
