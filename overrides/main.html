@@ -12,7 +12,7 @@
     With an image the card shows it large; without one it's a text card.
   -#}
   {% set meta = page.meta or {} %}
-  {% if page.is_homepage %}
+  {% if page.canonical_url == config.site_url %}
     {% set preview_title = config.site_name %}
   {% elif meta.title %}
     {% set preview_title = meta.title %}
