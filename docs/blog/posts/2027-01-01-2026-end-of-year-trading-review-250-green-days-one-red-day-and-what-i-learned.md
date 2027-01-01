@@ -113,7 +113,7 @@ If you see me post an account percentage return, it’s only to show a single po
 
 **Then I started again.** Once one strategy was close to its limit, I took a similar or new one through the same steps so I wasn’t relying on a single strategy, in case one fails at some point.
 
-**I continuosly adapted.** As markets changed and strategies seemed to weaken, I made many small adjustments as the year went by.
+**I continuously adapted.** As markets changed and strategies seemed to weaken, I made many small adjustments as the year went by.
 
 **I cut back on social media during market hours (as best as I could).** Trading got my full attention for most of the day. When I post more on social media, I can see my trading results suffer.
 
