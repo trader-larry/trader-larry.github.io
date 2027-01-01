@@ -65,3 +65,41 @@
 .md-typeset table:not([class]) th {
   min-width: 0;
 }
+
+/* Light theme: cool gray page with white cards, tables and header, so the page
+   is easier on the eyes and the cards stand out. Scoped to the light scheme;
+   the dark theme is not affected. To change the shade, edit the first line. */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f4f6f7;      /* page background */
+  --md-code-bg-color: #e7ebed;         /* code blocks, inline code, search box */
+  --md-typeset-table-color: #dce1e4;   /* table, card and header lines */
+}
+
+[data-md-color-scheme="default"] .md-header {
+  background-color: #ffffffe6;
+  box-shadow: 0 .05rem 0 var(--md-typeset-table-color);
+}
+
+[data-md-color-scheme="default"] .md-tabs {
+  background-color: #fff;
+  box-shadow: 0 -.05rem 0 inset var(--md-typeset-table-color);
+}
+
+[data-md-color-scheme="default"] .md-search__button {
+  background: var(--md-code-bg-color);
+}
+
+[data-md-color-scheme="default"] .md-typeset .grid.cards > ul > li {
+  background-color: #fff;
+  border-color: var(--md-typeset-table-color);
+  box-shadow: 0 1px 2px #0000000a;
+}
+
+[data-md-color-scheme="default"] .md-typeset .grid.cards > ul > li:is(:hover, :focus-within) {
+  border-color: transparent;
+  box-shadow: var(--md-shadow-z2);
+}
+
+[data-md-color-scheme="default"] .md-typeset table:not([class]) {
+  background-color: #fff;
+}
